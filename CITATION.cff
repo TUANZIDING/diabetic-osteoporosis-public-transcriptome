@@ -5,7 +5,11 @@ type: software
 version: "0.3.0"
 date-released: "2026-08-01"
 repository-code: "https://github.com/TUANZIDING/diabetic-osteoporosis-public-transcriptome"
-doi: "10.5281/zenodo.21739170"
+doi: "10.5281/zenodo.21739870"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.21739170"
+    description: "Zenodo concept DOI for all versions"
 license: MIT
 authors:
   - family-names: Pan

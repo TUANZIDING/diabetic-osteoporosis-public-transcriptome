@@ -44,7 +44,7 @@ The code uses fixed seeds where bootstrap resampling is performed. Before treati
 
 ## Citation and DOI
 
-The v0.3.0 release is permanently archived in Zenodo through the concept DOI [10.5281/zenodo.21739170](https://doi.org/10.5281/zenodo.21739170). The version-specific DOI will resolve to the v0.3.0 record after Zenodo publication; the GitHub repository remains the live code and issue-tracking location.
+The v0.3.0 release is permanently archived in Zenodo at [10.5281/zenodo.21739870](https://doi.org/10.5281/zenodo.21739870). The concept DOI [10.5281/zenodo.21739170](https://doi.org/10.5281/zenodo.21739170) resolves to the latest version; the GitHub repository remains the live code and issue-tracking location.
 
 ## Responsible use
 
