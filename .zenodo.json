@@ -3,7 +3,7 @@
   "description": "Reproducible code and derived non-identifying outputs for an evidence-graded public-transcriptome reanalysis of diabetic osteoporosis. Direct DOP discovery is separated from diabetes-only, low-BMD, orthogonal, and single-cell reference-localization evidence. The package is hypothesis-generating and does not claim diagnostic, causal, or therapeutic validity.",
   "upload_type": "software",
   "license": "MIT",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "keywords": [
     "diabetic osteoporosis",
     "type 2 diabetes",

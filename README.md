@@ -4,7 +4,7 @@ Reproducible code and derived non-identifying outputs for:
 
 > Pre-specified endocrine–bone axis activity and cross-cohort reproducibility in diabetic osteoporosis: an evidence-graded public transcriptome reanalysis
 
-Status: pre-submission analysis package v0.2. This repository is a public reproducibility deposit, not a claim of clinical validation or journal acceptance.
+Status: pre-submission analysis package v0.2.1. This repository is a public reproducibility deposit, not a claim of clinical validation or journal acceptance.
 
 ## Scope and interpretation
 
