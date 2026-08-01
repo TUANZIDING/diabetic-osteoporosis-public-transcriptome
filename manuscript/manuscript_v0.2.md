@@ -6,7 +6,7 @@
 
 *Corresponding author: Haixiang Ding; haixiangding001@gmail.com
 
-**Manuscript status:** internal English draft v0.2. Not yet submission-ready. Author metadata and declarations have been populated from author-provided documents; permanent code archive/DOI, direct-DOP external validation, and final submission QA remain unresolved.
+**Manuscript status:** internal English draft v0.2. Not yet submission-ready. Author metadata and declarations have been populated from author-provided documents; the permanent code archive and DOI are now available, while direct-DOP external validation and final submission QA remain unresolved.
 
 ## Abstract
 
@@ -100,15 +100,15 @@ For GSE169396, Cell Ranger-style matrix, feature, and barcode files were used wh
 
 ### Reproducibility and software
 
-The analysis was implemented in Python using pandas, NumPy, SciPy, statsmodels, and standard-library archive/integrity tools. The exact scripts, source manifest, intermediate tables, and SHA-256 fingerprints are archived in the project package. A permanent public code repository and DOI must be added before submission.
+The analysis was implemented in Python using pandas, NumPy, SciPy, statsmodels, and standard-library archive/integrity tools. The exact scripts, source manifest, intermediate tables, and SHA-256 fingerprints are archived in the public release package.
 
 ## Data availability
 
-All analysed datasets are third-party public resources. The direct-DOP expression matrix is available as Supplementary Material 2 of Chen et al. [1]. GSE156061, GSE62402, GSE169396, GSE180504, and GSE56815 are available from NCBI GEO under their respective accession codes [2–4,14–17]. The current project package contains the data-acquisition manifest, accession links, processing scripts, result tables, and integrity fingerprints. Before submission, the code and derived non-identifying result tables should be deposited in a permanent public repository with a DOI, and that DOI should replace the local project path in this statement.
+All analysed datasets are third-party public resources. The direct-DOP expression matrix is available as Supplementary Material 2 of Chen et al. [1]. GSE156061, GSE62402, GSE169396, GSE180504, and GSE56815 are available from NCBI GEO under their respective accession codes [2–4,14–17]. The data-acquisition manifest, accession links, processing scripts, result tables, figures, supplementary tables, and integrity fingerprints are permanently archived in the public GitHub repository [TUANZIDING/diabetic-osteoporosis-public-transcriptome](https://github.com/TUANZIDING/diabetic-osteoporosis-public-transcriptome) at release v0.2.1 and in Zenodo (https://doi.org/10.5281/zenodo.21739172). Raw third-party expression files are not redistributed.
 
 ## Code availability
 
-The custom Python scripts used for pathway scoring, independent validation, robustness checks, and coarse single-cell localization are included in the current project package. A permanent public repository link and version tag are required before submission. The manuscript will not claim that code is publicly archived until that deposit is completed.
+The custom Python scripts used for pathway scoring, orthogonal public validation, robustness checks, figure generation, supplementary-table export, and coarse single-cell localization are available at [TUANZIDING/diabetic-osteoporosis-public-transcriptome](https://github.com/TUANZIDING/diabetic-osteoporosis-public-transcriptome), release v0.2.1, archived in Zenodo at https://doi.org/10.5281/zenodo.21739172. The repository excludes raw third-party expression files and author source documents.
 
 ## Ethics statement
 

@@ -44,7 +44,7 @@ The code uses fixed seeds where bootstrap resampling is performed. Before treati
 
 ## Citation and DOI
 
-The repository is intended to be archived through Zenodo after a versioned GitHub release. The DOI must be added to `CITATION.cff` and the manuscript only after Zenodo has issued and resolved it. No DOI is asserted until that external record exists.
+The v0.2.1 release is permanently archived in Zenodo: [10.5281/zenodo.21739172](https://doi.org/10.5281/zenodo.21739172). The DOI resolves to the archived release; the GitHub repository remains the live code and issue-tracking location.
 
 ## Responsible use
 
