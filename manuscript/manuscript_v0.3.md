@@ -124,11 +124,11 @@ The analysis was implemented in Python using pandas, NumPy, SciPy, statsmodels, 
 
 ## Data availability
 
-All analysed datasets are third-party public resources. The direct-DOP expression matrix is available as Supplementary Material 2 of Chen et al. [1]. GSE156061, GSE62402, GSE169396, GSE180504, and GSE56815 are available from NCBI GEO under their respective accession codes [2–4,14–17]. The data-acquisition manifest, accession links, processing scripts, result tables, figures, supplementary tables, and integrity fingerprints are permanently archived in the public GitHub repository [TUANZIDING/diabetic-osteoporosis-public-transcriptome](https://github.com/TUANZIDING/diabetic-osteoporosis-public-transcriptome) and in the versioned Zenodo archive (https://doi.org/10.5281/zenodo.21739170). Raw third-party expression files are not redistributed.
+All analysed datasets are third-party public resources. The direct-DOP expression matrix is available as Supplementary Material 2 of Chen et al. [1]. GSE156061, GSE62402, GSE169396, GSE180504, and GSE56815 are available from NCBI GEO under their respective accession codes [2–4,14–17]. The data-acquisition manifest, accession links, processing scripts, result tables, figures, supplementary tables, and integrity fingerprints are permanently archived in the public GitHub repository [TUANZIDING/diabetic-osteoporosis-public-transcriptome](https://github.com/TUANZIDING/diabetic-osteoporosis-public-transcriptome) and in the versioned Zenodo archive (https://doi.org/10.5281/zenodo.21739870). Raw third-party expression files are not redistributed.
 
 ## Code availability
 
-The custom Python scripts used for pathway scoring, orthogonal public validation, robustness checks, figure generation, supplementary-table export, and coarse single-cell localization are available at [TUANZIDING/diabetic-osteoporosis-public-transcriptome](https://github.com/TUANZIDING/diabetic-osteoporosis-public-transcriptome), archived in the versioned Zenodo record at https://doi.org/10.5281/zenodo.21739170. The repository excludes raw third-party expression files and author source documents.
+The custom Python scripts used for pathway scoring, orthogonal public validation, robustness checks, figure generation, supplementary-table export, and coarse single-cell localization are available at [TUANZIDING/diabetic-osteoporosis-public-transcriptome](https://github.com/TUANZIDING/diabetic-osteoporosis-public-transcriptome), archived in the versioned Zenodo record at https://doi.org/10.5281/zenodo.21739870. The repository excludes raw third-party expression files and author source documents.
 
 ## Ethics statement
 
