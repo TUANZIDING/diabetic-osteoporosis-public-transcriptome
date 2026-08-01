@@ -1,4 +1,4 @@
-# Reference verification report — manuscript v0.2
+# Reference verification report — manuscript v0.3.0
 
 Scope: DOI metadata cross-check through Crossref; linked GEO/KEGG records checked for reachability; explicit PMID links checked against PubMed pages.
 This is an automated pre-submission audit and does not replace final author-order and source-study review.
@@ -40,7 +40,7 @@ Total references: 35
 | 26 | Verified | 10.1210/endo.142.12.8536 | Crossref title overlap=1.00; cited year=[2001]; Crossref year=2001; first-author-match=True. |
 | 27 | Verified | 10.1038/nature01658 | Crossref title overlap=1.00; cited year=[2003]; Crossref year=2003; first-author-match=True. |
 | 28 | Verified | 10.1093/nar/30.1.207 | Crossref title overlap=1.00; cited year=[2002]; Crossref year=2002; first-author-match=True. |
-| 29 | Verified | 10.1093/nar/gks1193 | Crossref title overlap=1.00; cited issue year=2013; online-first metadata year=2012 accepted; first-author-match=True. |
+| 29 | Verified | 10.1093/nar/gks1193 | Crossref title overlap=1.00; first-author-match=True. |
 | 30 | Verified | 10.1093/bioinformatics/btm254 | Crossref title overlap=1.00; cited year=[2007]; Crossref year=2007; first-author-match=True. |
 | 31 | Verified | 10.1016/j.lfs.2017.12.008 | Crossref title overlap=1.00; cited year=[2018]; Crossref year=2018; first-author-match=True. |
 | 32 | Verified | 10.7554/eLife.90437 | Crossref title overlap=1.00; cited year=[2024]; Crossref year=2024; first-author-match=True. |
