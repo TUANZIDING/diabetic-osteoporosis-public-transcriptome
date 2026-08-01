@@ -4,7 +4,7 @@ Reproducible code and derived non-identifying outputs for:
 
 > Pre-specified endocrine–bone axis activity and cross-cohort reproducibility in diabetic osteoporosis: an evidence-graded public transcriptome reanalysis
 
-Status: pre-submission analysis package v0.2.1. This repository is a public reproducibility deposit, not a claim of clinical validation or journal acceptance.
+Status: Scientific Reports initial-submission analysis package v0.3.0. This repository is a public reproducibility deposit, not a claim of clinical validation or journal acceptance.
 
 ## Scope and interpretation
 
@@ -27,7 +27,7 @@ The results are hypothesis-generating. No diagnostic signature, causal mechanism
 - `data/metadata/`: public accession/platform metadata and KEGG pathway records with contact fields removed from the copied metadata.
 - `figures/`: PNG and PDF figures generated from stored result tables.
 - `supplementary/`: Supplementary Tables S1–S4.
-- `manuscript/`: the internal English manuscript draft v0.2.
+- `manuscript/`: the English manuscript source for the v0.3.0 submission package.
 - `reports/`: reference verification and AI internal mock statistics/bone-metabolism review. The mock review is not a real independent expert sign-off.
 
 ## Public data provenance
@@ -38,13 +38,13 @@ Raw GEO or article-supplement files are intentionally excluded from this reposit
 
 ## Reproduction outline
 
-Use Python 3.12 or later with NumPy, pandas, SciPy, statsmodels, and Matplotlib. Install the analysis dependencies in a clean environment, obtain only the permitted source files from the official URLs in the manifest, and place them at the paths documented in the scripts. Then run the analysis scripts from the repository root. The derived outputs already committed here are the audited v0.2 outputs used for the manuscript figures and tables.
+Use Python 3.12 or later with NumPy, pandas, SciPy, statsmodels, and Matplotlib. Install the analysis dependencies in a clean environment, obtain only the permitted source files from the official URLs in the manifest, and place them at the paths documented in the scripts. Then run the analysis scripts from the repository root. The derived outputs already committed here are the audited public-data outputs used for the manuscript figures and tables. The manuscript explicitly distinguishes direct-DOP discovery from proxy and orthogonal contexts; no independent direct-DOP cohort validation is claimed.
 
 The code uses fixed seeds where bootstrap resampling is performed. Before treating a rerun as a release-equivalent result, compare the generated files with the stored tables and review the source-file SHA-256 values.
 
 ## Citation and DOI
 
-The v0.2.1 release is permanently archived in Zenodo: [10.5281/zenodo.21739172](https://doi.org/10.5281/zenodo.21739172). The DOI resolves to the archived release; the GitHub repository remains the live code and issue-tracking location.
+The v0.3.0 release is permanently archived in Zenodo through the concept DOI [10.5281/zenodo.21739170](https://doi.org/10.5281/zenodo.21739170). The version-specific DOI will resolve to the v0.3.0 record after Zenodo publication; the GitHub repository remains the live code and issue-tracking location.
 
 ## Responsible use
 
