@@ -1,0 +1,34 @@
+{
+  "source": "GSE169396",
+  "requested_samples": [
+    "GSM5201883:S1",
+    "GSM5201884:S2",
+    "GSM5201885:S3",
+    "GSM5201886:S4"
+  ],
+  "loaded_integrity_verified_samples": [
+    "GSM5201883:S1"
+  ],
+  "missing_or_incomplete_samples": [
+    "GSM5201884:S2",
+    "GSM5201885:S3",
+    "GSM5201886:S4"
+  ],
+  "raw_cells": 5538,
+  "retained_cells": 5131,
+  "retention_fraction": 0.9265077645359335,
+  "qc_thresholds": {
+    "library_counts_min": 500,
+    "detected_genes_min": 200,
+    "mitochondrial_fraction_max": 0.2
+  },
+  "per_sample": {
+    "S1": {
+      "cells": 5538,
+      "median_counts": 2132,
+      "median_detected_genes": 820
+    }
+  },
+  "annotation": "marker-assisted coarse categories; unresolved cells retained",
+  "interpretation_boundary": "reference human bone atlas localization only; not DOP disease validation"
+}

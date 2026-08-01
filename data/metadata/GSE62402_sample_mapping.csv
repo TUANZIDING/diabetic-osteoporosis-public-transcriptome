@@ -1,0 +1,11 @@
+gsm,title,source,first_probe_value,matrix_column_match,mapped_group
+GSM1526572,Human Female high BMD_1,Healthy female_high_BMD,3.318716405,ams_G1,High_BMD
+GSM1526573,Human Female high BMD_2,Healthy female_high_BMD,4.200964389,ams_G3,High_BMD
+GSM1526574,Human Female high BMD_3,Healthy female_high_BMD,3.818733682,ams_G5,High_BMD
+GSM1526575,Human Female high BMD_4,Healthy female_high_BMD,2.853270894,ams_G6,High_BMD
+GSM1526576,Human Female high BMD_5,Healthy female_high_BMD,4.718093283,ams_G7,High_BMD
+GSM1526577,Human Female low BMD_1,Healthy female_low_BMD,2.76070235,ams_D1,Low_BMD
+GSM1526578,Human Female low BMD_2,Healthy female_low_BMD,2.50469102,ams_D4,Low_BMD
+GSM1526579,Human Female low BMD_3,Healthy female_low_BMD,2.955890998,ams_D6,Low_BMD
+GSM1526580,Human Female low BMD_4,Healthy female_low_BMD,3.130230406,ams_D8,Low_BMD
+GSM1526581,Human Female low BMD_5,Healthy female_low_BMD,2.834179494,ams_D9,Low_BMD

@@ -1,0 +1,236 @@
+ENTRY       hsa04141                    Pathway
+NAME        Protein processing in endoplasmic reticulum - Homo sapiens (human)
+DESCRIPTION The endoplasmic reticulum (ER) is a subcellular organelle where proteins are folded with the help of lumenal chaperones. Newly synthesized peptides enter the ER via the sec61 pore and are glycosylated. Correctly folded proteins are packaged into transport vesicles that shuttle them to the Golgi complex. Misfolded proteins are retained within the ER lumen in complex with molecular chaperones. Proteins that are terminally misfolded bind to BiP and are directed toward degradation through the proteasome in a process called ER-associated degradation (ERAD). Accumulation of misfolded proteins in the ER causes ER stress and activates a signaling pathway called the unfolded protein response (UPR). In certain severe situations, however, the protective mechanisms activated by the UPR are not sufficient to restore normal ER function and cells die by apoptosis.
+CLASS       Genetic Information Processing; Folding, sorting and degradation
+PATHWAY_MAP hsa04141  Protein processing in endoplasmic reticulum
+NETWORK     nt06180  Pathogenic Escherichia coli
+            nt06460  Alzheimer disease
+            nt06463  Parkinson disease
+            nt06464  Amyotrophic lateral sclerosis
+            nt06465  Prion disease
+            nt06466  Pathways of neurodegeneration
+            nt06534  Unfolded protein response
+  ELEMENT   N01009  PERK-ATF4 signaling pathway
+            N01011  IRE1a-XBP1 signaling pathway
+            N01013  IRE1a-JNK signaling pathway
+            N01015  ATF6-mediated transcription
+            N01289  COPII vesicle formation
+DRUG        D10964  Omaveloxolone (USAN/INN)
+DBLINKS     GO: 0030433 0034976
+ORGANISM    Homo sapiens (human) [GN:hsa]
+GENE        100128731  OST4; dolichyl-diphosphooligosaccharide--protein glycosyltransferase subunit 4 [KO:K00730]
+            100506742  CASP12; inactive caspase-12 [KO:K04741] [EC:3.4.22.-]
+            10113  PREB; guanine nucleotide-exchange factor SEC12 isoform 1 [KO:K14003]
+            10130  PDIA6; protein disulfide-isomerase A6 isoform d precursor [KO:K09584] [EC:5.3.4.1]
+            10134  BCAP31; B-cell receptor-associated protein 31 isoform b [KO:K14009]
+            102724652  CRYAA; alpha-crystallin A2 chain isoform 1 [KO:K09541]
+            10273  STUB1; E3 ubiquitin-protein ligase CHIP isoform a [KO:K09561] [EC:2.3.2.27]
+            10277  UBE4B; ubiquitin conjugation factor E4 B isoform 1 [KO:K10597] [EC:2.3.2.27]
+            10294  DNAJA2; dnaJ homolog subfamily A member 2 [KO:K09503]
+            10299  MARCHF6; E3 ubiquitin-protein ligase MARCHF6 isoform 1 [KO:K10661] [EC:2.3.2.27]
+            10427  SEC24B; protein transport protein Sec24B isoform a [KO:K14007]
+            10483  SEC23B; protein transport protein Sec23B isoform 1 [KO:K14006]
+            10484  SEC23A; protein transport protein Sec23A [KO:K14006]
+            10525  HYOU1; hypoxia up-regulated protein 1 isoform 1 precursor [KO:K09486]
+            10802  SEC24A; protein transport protein Sec24A isoform 1 [KO:K14007]
+            10808  HSPH1; heat shock protein 105 kDa isoform 1 [KO:K09485]
+            10905  MAN1A2; mannosyl-oligosaccharide 1,2-alpha-mannosidase IB [KO:K01230] [EC:3.2.1.113]
+            10952  SEC61B; protein transport protein Sec61 subunit beta [KO:K09481]
+            10956  OS9; protein OS-9 isoform 1 precursor [KO:K10088]
+            10960  LMAN2; vesicular integral-membrane protein VIP36 precursor [KO:K10082]
+            10961  ERP29; endoplasmic reticulum resident protein 29 isoform 1 precursor [KO:K09586]
+            10970  CKAP4; cytoskeleton-associated protein 4 [KO:K13999]
+            111089941  MMP24-AS1-EDEM2; ER degradation-enhancing alpha-mannosidase-like protein 2 [KO:K10085]
+            11231  SEC63; translocation protein SEC63 homolog [KO:K09540]
+            11253  MAN1B1; endoplasmic reticulum mannosyl-oligosaccharide 1,2-alpha-mannosidase [KO:K23741]
+            115253422  DUS4L-BCAP29; DUS4L-BCAP29 protein isoform a [KO:K05545 K28771] [EC:1.3.1.90]
+            118424  UBE2J2; ubiquitin-conjugating enzyme E2 J2 isoform 2 [KO:K04554] [EC:2.3.2.23]
+            133022  TRAM1L1; translocating chain-associated membrane protein 1-like 1 [KO:K14010]
+            1388  ATF6B; cyclic AMP-dependent transcription factor ATF-6 beta isoform a [KO:K09049]
+            1409  CRYAA; alpha-crystallin A chain isoform 1 [KO:K09541]
+            1410  CRYAB; alpha-crystallin B chain isoform 1 [KO:K09542]
+            1603  DAD1; dolichyl-diphosphooligosaccharide--protein glycosyltransferase subunit DAD1 [KO:K12668]
+            1649  DDIT3; DNA damage-inducible transcript 3 protein isoform 2 [KO:K04452]
+            1650  DDOST; dolichyl-diphosphooligosaccharide--protein glycosyltransferase 48 kDa subunit precursor [KO:K12670]
+            165324  UBXN2A; UBX domain-containing protein 2A [KO:K24349]
+            1965  EIF2S1; eukaryotic translation initiation factor 2 subunit 1 [KO:K03237]
+            200185  KRTCAP2; dolichyl-diphosphooligosaccharide--protein glycosyltransferase subunit KCP2 [KO:K28202]
+            201595  STT3B; dolichyl-diphosphooligosaccharide--protein glycosyltransferase subunit STT3B [KO:K07151] [EC:2.4.99.18]
+            2081  ERN1; serine/threonine-protein kinase/endoribonuclease IRE1 precursor [KO:K08852] [EC:2.7.11.1 3.1.26.-]
+            22824  HSPA4L; heat shock 70 kDa protein 4L isoform 1 [KO:K09485]
+            22872  SEC31A; protein transport protein Sec31A isoform 1 [KO:K14005]
+            22926  ATF6; cyclic AMP-dependent transcription factor ATF-6 alpha isoform 1 [KO:K09054]
+            23190  UBXN4; UBX domain-containing protein 4 [KO:K24348]
+            23193  GANAB; neutral alpha-glucosidase AB isoform 2 precursor [KO:K05546] [EC:3.2.1.207]
+            23471  TRAM1; translocating chain-associated membrane protein 1 isoform 1 [KO:K14010]
+            23480  SEC61G; protein transport protein Sec61 subunit gamma [KO:K07342]
+            23640  HSPBP1; hsp70-binding protein 1 isoform 2 [KO:K09562]
+            23645  PPP1R15A; protein phosphatase 1 regulatory subunit 15A [KO:K14019]
+            258010  SVIP; small VCP/p97-interacting protein isoform 4 [KO:K14014]
+            25956  SEC31B; protein transport protein Sec31B [KO:K14005]
+            26232  FBXO2; F-box only protein 2 [KO:K10099]
+            26270  FBXO6; F-box only protein 6 [KO:K10100]
+            267  AMFR; E3 ubiquitin-protein ligase AMFR isoform c [KO:K10636] [EC:2.3.2.36]
+            27248  ERLEC1; endoplasmic reticulum lectin 1 isoform 1 precursor [KO:K14008]
+            285126  DNAJC5G; dnaJ homolog subfamily C member 5G isoform 1 [KO:K09525]
+            2923  PDIA3; protein disulfide-isomerase A3 precursor [KO:K08056] [EC:5.3.4.1]
+            29927  SEC61A1; protein transport protein Sec61 subunit alpha isoform 1 isoform 1 [KO:K10956]
+            29978  UBQLN2; ubiquilin-2 [KO:K04523]
+            29979  UBQLN1; ubiquilin-1 isoform 1 [KO:K04523]
+            30001  ERO1A; ERO1-like protein alpha isoform 2 precursor [KO:K10950] [EC:1.8.4.-]
+            3300  DNAJB2; dnaJ homolog subfamily B member 2 isoform b [KO:K09508]
+            3301  DNAJA1; dnaJ homolog subfamily A member 1 isoform 1 [KO:K09502]
+            3303  HSPA1A; heat shock 70 kDa protein 1A [KO:K03283]
+            3304  HSPA1B; heat shock 70 kDa protein 1B [KO:K03283]
+            3305  HSPA1L; heat shock 70 kDa protein 1-like [KO:K03283]
+            3309  HSPA5; endoplasmic reticulum chaperone BiP precursor [KO:K09490] [EC:5.6.1.10]
+            3310  HSPA6; heat shock 70 kDa protein 6 [KO:K03283]
+            3312  HSPA8; heat shock cognate 71 kDa protein isoform 1 [KO:K03283]
+            3320  HSP90AA1; heat shock protein HSP 90-alpha isoform 2 [KO:K04079]
+            3326  HSP90AB1; heat shock protein HSP 90-beta isoform a [KO:K04079]
+            3337  DNAJB1; dnaJ homolog subfamily B member 1 isoform 1 [KO:K09507]
+            3703  STT3A; dolichyl-diphosphooligosaccharide--protein glycosyltransferase subunit STT3A isoform a [KO:K07151] [EC:2.4.99.18]
+            3998  LMAN1; protein ERGIC-53 precursor [KO:K10080]
+            4121  MAN1A1; mannosyl-oligosaccharide 1,2-alpha-mannosidase IA [KO:K01230] [EC:3.2.1.113]
+            4217  MAP3K5; mitogen-activated protein kinase kinase kinase 5 isoform 2 [KO:K04426] [EC:2.7.11.25]
+            4287  ATXN3; ataxin-3 reference isoform [KO:K11863] [EC:3.4.22.-]
+            468  ATF4; cyclic AMP-dependent transcription factor ATF-4 [KO:K04374]
+            4780  NFE2L2; nuclear factor erythroid 2-related factor 2 isoform 1 [KO:K05638]
+            5034  P4HB; protein disulfide-isomerase precursor [KO:K09580] [EC:5.3.4.1]
+            50613  UBQLN3; ubiquilin-3 [KO:K04523]
+            5071  PRKN; E3 ubiquitin-protein ligase parkin isoform 1 [KO:K04556] [EC:2.3.2.31]
+            51009  DERL2; derlin-2 isoform a [KO:K13989]
+            51035  UBXN1; UBX domain-containing protein 1 isoform 2 [KO:K24348]
+            51128  SAR1B; small COPII coat GTPase SAR1B [KO:K07953] [EC:3.6.5.-]
+            51360  MBTPS2; membrane-bound transcription factor site-2 protease [KO:K07765] [EC:3.4.24.85]
+            51465  UBE2J1; ubiquitin-conjugating enzyme E2 J1 [KO:K10578] [EC:2.3.2.23]
+            51619  UBE2D4; ubiquitin-conjugating enzyme E2 D4 [KO:K06689] [EC:2.3.2.23]
+            51726  DNAJB11; dnaJ homolog subfamily B member 11 isoform 1 precursor [KO:K09517]
+            54431  DNAJC10; dnaJ homolog subfamily C member 10 isoform 1 precursor [KO:K09530] [EC:1.8.4.-]
+            54788  DNAJB12; dnaJ homolog subfamily B member 12 isoform 1 [KO:K09518]
+            55176  SEC61A2; protein transport protein Sec61 subunit alpha isoform 2 isoform a [KO:K10956]
+            55432  YOD1; ubiquitin thioesterase OTU1 isoform 1 [KO:K13719] [EC:3.1.2.-]
+            55666  NPLOC4; nuclear protein localization protein 4 homolog isoform 1 [KO:K14015]
+            55741  EDEM2; ER degradation-enhancing alpha-mannosidase-like protein 2 isoform 1 precursor [KO:K10085]
+            55757  UGGT2; UDP-glucose:glycoprotein glucosyltransferase 2 precursor [KO:K11718] [EC:2.4.1.-]
+            55768  NGLY1; peptide-N(4)-(N-acetyl-beta-glucosaminyl)asparagine amidase isoform 1 [KO:K01456] [EC:3.5.1.52]
+            55829  SELENOS; selenoprotein S isoform 1 [KO:K14025]
+            5589  PRKCSH; glucosidase 2 subunit beta isoform 1 precursor [KO:K08288]
+            55968  NSFL1C; NSFL1 cofactor p47 isoform a [KO:K14012]
+            55973  BCAP29; B-cell receptor-associated protein 29 isoform b [KO:K28771]
+            5599  MAPK8; mitogen-activated protein kinase 8 isoform alpha2 [KO:K04440] [EC:2.7.11.24]
+            5601  MAPK9; mitogen-activated protein kinase 9 isoform alpha2 [KO:K04440] [EC:2.7.11.24]
+            5602  MAPK10; mitogen-activated protein kinase 10 isoform 1 [KO:K04440] [EC:2.7.11.24]
+            5609  MAP2K7; dual specificity mitogen-activated protein kinase kinase 7 isoform 3 [KO:K04431] [EC:2.7.12.2]
+            5611  DNAJC3; dnaJ homolog subfamily C member 3 precursor [KO:K09523]
+            56605  ERO1B; ERO1-like protein beta precursor [KO:K10976] [EC:1.8.4.-]
+            56681  SAR1A; small COPII coat GTPase SAR1A [KO:K07953] [EC:3.6.5.-]
+            56886  UGGT1; UDP-glucose:glycoprotein glucosyltransferase 1 precursor [KO:K11718] [EC:2.4.1.-]
+            56893  UBQLN4; ubiquilin-4 isoform 1 [KO:K04523]
+            57134  MAN1C1; mannosyl-oligosaccharide 1,2-alpha-mannosidase IC isoform 1 [KO:K01230] [EC:3.2.1.113]
+            573  BAG1; BAG family molecular chaperone regulator 1 isoform BAG-1L [KO:K09555]
+            578  BAK1; bcl-2 homologous antagonist/killer [KO:K14021]
+            581  BAX; apoptosis regulator BAX isoform alpha [KO:K02159]
+            58505  OSTC; oligosaccharyltransferase complex subunit OSTC isoform 1 [KO:K26501]
+            5886  RAD23A; UV excision repair protein RAD23 homolog A isoform 1 [KO:K10839]
+            5887  RAD23B; UV excision repair protein RAD23 homolog B isoform 1 [KO:K10839]
+            596  BCL2; apoptosis regulator Bcl-2 isoform alpha [KO:K02161]
+            6048  RNF5; E3 ubiquitin-protein ligase RNF5 [KO:K10666] [EC:2.3.2.27]
+            6184  RPN1; dolichyl-diphosphooligosaccharide--protein glycosyltransferase subunit 1 precursor [KO:K12666]
+            6185  RPN2; dolichyl-diphosphooligosaccharide--protein glycosyltransferase subunit 2 isoform 1 precursor [KO:K12667]
+            6238  RRBP1; ribosome-binding protein 1 isoform 1 [KO:K14000]
+            6396  SEC13; protein SEC13 homolog isoform 1 [KO:K14004]
+            6400  SEL1L; protein sel-1 homolog 1 isoform 1 precursor [KO:K14026]
+            64215  DNAJC1; dnaJ homolog subfamily C member 1 precursor [KO:K09521]
+            64374  SIL1; nucleotide exchange factor SIL1 precursor [KO:K14001]
+            646567  OSTCP2; oligosaccharyltransferase complex subunit OSTC-like [KO:K26501]
+            6500  SKP1; S-phase kinase-associated protein 1 isoform b [KO:K03094]
+            6745  SSR1; translocon-associated protein subunit alpha isoform 1 precursor [KO:K13249]
+            6746  SSR2; translocon-associated protein subunit beta precursor [KO:K13250]
+            6747  SSR3; translocon-associated protein subunit gamma isoform 2 [KO:K13251]
+            6748  SSR4; translocon-associated protein subunit delta isoform 2 precursor [KO:K04571]
+            7095  SEC62; translocation protein SEC62 [KO:K12275]
+            7184  HSP90B1; endoplasmin precursor [KO:K09487]
+            7186  TRAF2; TNF receptor-associated factor 2 [KO:K03173] [EC:2.3.2.27]
+            7321  UBE2D1; ubiquitin-conjugating enzyme E2 D1 isoform 1 [KO:K06689] [EC:2.3.2.23]
+            7322  UBE2D2; ubiquitin-conjugating enzyme E2 D2 isoform 1 [KO:K06689] [EC:2.3.2.23]
+            7323  UBE2D3; ubiquitin-conjugating enzyme E2 D3 isoform 1 [KO:K06689] [EC:2.3.2.23]
+            7326  UBE2G1; ubiquitin-conjugating enzyme E2 G1 [KO:K10575] [EC:2.3.2.23]
+            7327  UBE2G2; ubiquitin-conjugating enzyme E2 G2 isoform 1 [KO:K04555] [EC:2.3.2.23]
+            7353  UFD1; ubiquitin recognition factor in ER-associated degradation protein 1 isoform A [KO:K14016]
+            7415  VCP; transitional endoplasmic reticulum ATPase isoform 1 [KO:K13525]
+            746  TMEM258; dolichyl-diphosphooligosaccharide--protein glycosyltransferase subunit TMEM258 [KO:K26502]
+            7466  WFS1; wolframin [KO:K14020]
+            7494  XBP1; X-box-binding protein 1 isoform XBP1(U) [KO:K09027]
+            7841  MOGS; mannosyl-oligosaccharide glucosidase isoform 1 [KO:K01228] [EC:3.2.1.106]
+            79139  DERL1; derlin-1 isoform a [KO:K11519]
+            79748  LMAN1L; protein ERGIC-53-like precursor [KO:K10081]
+            7991  TUSC3; dolichyl-diphosphooligosaccharide--protein glycosyltransferase subunit TUSC3 isoform 1 precursor [KO:K19478]
+            7993  UBXN8; UBX domain-containing protein 8 isoform 1 [KO:K24351]
+            80267  EDEM3; ER degradation-enhancing alpha-mannosidase-like protein 3 isoform 2 precursor [KO:K10086]
+            80331  DNAJC5; dnaJ homolog subfamily C member 5 [KO:K09525]
+            80343  SEL1L2; protein sel-1 homolog 2 isoform 3 precursor [KO:K14026]
+            80700  UBXN6; UBX domain-containing protein 6 isoform 1 [KO:K14011]
+            811  CALR; calreticulin precursor [KO:K08057]
+            81567  TXNDC5; thioredoxin domain-containing protein 5 isoform 1 precursor [KO:K13984] [EC:5.3.4.1]
+            821  CANX; calnexin isoform d precursor [KO:K08054]
+            823  CAPN1; calpain-1 catalytic subunit [KO:K01367] [EC:3.4.22.52]
+            824  CAPN2; calpain-2 catalytic subunit isoform 1 [KO:K03853] [EC:3.4.22.53]
+            84061  MAGT1; dolichyl-diphosphooligosaccharide--protein glycosyltransferase subunit MAGT1 isoform 1 precursor [KO:K19478]
+            84447  SYVN1; E3 ubiquitin-protein ligase synoviolin isoform b [KO:K10601] [EC:2.3.2.27]
+            8454  CUL1; cullin-1 [KO:K03347]
+            85479  DNAJC5B; dnaJ homolog subfamily C member 5B [KO:K09525]
+            8720  MBTPS1; membrane-bound transcription factor site-1 protease preproprotein [KO:K08653] [EC:3.4.21.112]
+            91319  DERL3; derlin-3 isoform 2 [KO:K13989]
+            91445  RNF185; E3 ubiquitin-protein ligase RNF185 isoform 1 [KO:K10666] [EC:2.3.2.27]
+            92552  ATXN3L; ataxin-3-like protein isoform 1 [KO:K11863] [EC:3.4.22.-]
+            9373  PLAA; phospholipase A-2-activating protein isoform 1 [KO:K14018]
+            9451  EIF2AK3; eukaryotic translation initiation factor 2-alpha kinase 3 isoform 1 precursor [KO:K08860] [EC:2.7.11.1]
+            9532  BAG2; BAG family molecular chaperone regulator 2 [KO:K09556]
+            9601  PDIA4; protein disulfide-isomerase A4 isoform 2 precursor [KO:K09582] [EC:5.3.4.1]
+            9632  SEC24C; protein transport protein Sec24C [KO:K14007]
+            9695  EDEM1; ER degradation-enhancing alpha-mannosidase-like protein 1 [KO:K10084]
+            9709  HERPUD1; homocysteine-responsive endoplasmic reticulum-resident ubiquitin-like domain member 1 protein isoform 1 [KO:K14027]
+            9871  SEC24D; protein transport protein Sec24D isoform 1 [KO:K14007]
+            9978  RBX1; E3 ubiquitin-protein ligase RBX1 [KO:K03868] [EC:2.3.2.32]
+COMPOUND    C00076  Calcium cation
+            G00009  
+            G00010  
+            G00011  
+            G00012  
+            G10694  
+REFERENCE   PMID:19491040
+  AUTHORS   Naidoo N
+  TITLE     ER and aging-Protein folding and the ER stress response.
+  JOURNAL   Ageing Res Rev 8:150-9 (2009)
+            DOI:10.1016/j.arr.2009.03.001
+REFERENCE   PMID:18023214
+  AUTHORS   Malhotra JD, Kaufman RJ
+  TITLE     The endoplasmic reticulum and the unfolded protein response.
+  JOURNAL   Semin Cell Dev Biol 18:716-31 (2007)
+            DOI:10.1016/j.semcdb.2007.09.003
+REFERENCE   PMID:20347046
+  AUTHORS   Maattanen P, Gehring K, Bergeron JJ, Thomas DY
+  TITLE     Protein quality control in the ER: the recognition of misfolded proteins.
+  JOURNAL   Semin Cell Dev Biol 21:500-11 (2010)
+            DOI:10.1016/j.semcdb.2010.03.006
+REFERENCE   PMID:20219571
+  AUTHORS   Stolz A, Wolf DH
+  TITLE     Endoplasmic reticulum associated protein degradation: a chaperone assisted journey to hell.
+  JOURNAL   Biochim Biophys Acta 1803:694-705 (2010)
+            DOI:10.1016/j.bbamcr.2010.02.005
+REFERENCE   PMID:20112977
+  AUTHORS   Dejgaard K, Theberge JF, Heath-Engel H, Chevet E, Tremblay ML, Thomas DY
+  TITLE     Organization of the Sec61 translocon, studied by high resolution native electrophoresis.
+  JOURNAL   J Proteome Res 9:1763-71 (2010)
+            DOI:10.1021/pr900900x
+REL_PATHWAY hsa00510  N-Glycan biosynthesis
+            hsa03050  Proteasome
+            hsa03060  Protein export
+            hsa04210  Apoptosis
+            hsa04930  Type II diabetes mellitus
+            hsa05010  Alzheimer disease
+            hsa05012  Parkinson disease
+            hsa05020  Prion disease
+KO_PATHWAY  ko04141
+///

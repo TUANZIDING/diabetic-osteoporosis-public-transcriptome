@@ -1,0 +1,53 @@
+^SAMPLE = GSM1526572
+!Sample_title = Human Female high BMD_1
+!Sample_geo_accession = GSM1526572
+!Sample_status = Public on Oct 17 2014
+!Sample_submission_date = Oct 16 2014
+!Sample_last_update_date = Oct 17 2014
+!Sample_type = RNA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = Healthy female_high_BMD
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = tissue: blood
+!Sample_characteristics_ch1 = cell type: Peripheral blood monocytes
+!Sample_characteristics_ch1 = Sex: female
+!Sample_treatment_protocol_ch1 = Monocyte isolation：A monocyte negative isolation kit (Order No. 130-091-153, Miltenyi Biotec Inc., Auburn, CA, USA) was used to isolate circulating monocytes from 150mL whole blood.
+!Sample_growth_protocol_ch1 = One hundred and fifty milliliters of peripheral blood were drawn for each selected subject.
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Genomic DNA was extracted from the freshly isolated PBMs. Total RNA from monocytes was extracted using a Qiagen RNeasy Mini Kit . RNA integrity was assessed by using an Agilent 2100 Bioanalyzer .
+!Sample_label_ch1 = biotin
+!Sample_label_protocol_ch1 = Double-stranded cDNA was synthesized by using the Superscript Choice System, followed by an in vitro transcription reaction with a T-7 (dT24) primer to produce biotinylated cRNA. The full-length cRNAs were fragmented to 20 to 200 bp and hybridized to Affymetrix GeneChip Human Exon 1.0 ST Array. 100 ng of total RNA was amplified and labeled using the Affymetrix Whole-Transcript (WT) Sense Target Labeling Protocol without rRNA reduction.
+!Sample_hyb_protocol = Affymetrix GeneChip Human Exon 1.0 ST arrays were hybridized with 11 μg of labeled sense DNA.
+!Sample_scan_protocol = Array scanning was performed according to the protocol described in WT Sense Target Labeling Assay Manual
+!Sample_data_processing = All the expression data of the 10 samples had been preprocessed using robust multichip average (RMA) normalization.
+!Sample_platform_id = GPL5175
+!Sample_supplementary_file = ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1526nnn/GSM1526572/suppl/GSM1526572_120529-10878B_G1_HuEx-1_0-st-v2_.CEL.gz
+!Sample_series_id = GSE62402
+!Sample_series_id = GSE62589
+!Sample_data_row_count = 22011
+#ID_REF = 
+#VALUE = log2 RMA signal
+!sample_table_begin
+ID_REF	VALUE
+3676709	3.318716405
+2899194	4.593284357
+3819584	4.767111397
+2351004	4.101673043
+3335640	3.384016552
+3417345	4.325948004
+2844337	5.569254772
+3477610	4.389425518
+3453486	2.777402458
+3275300	7.012690018
+2901757	5.538746881
+3662236	8.42890806
+3901333	6.165926659
+3275540	3.538450092
+4028716	5.861816602
+3589410	6.057945375
+3980968	3.913247353
+3444525	2.59817981
+3958313	5.13513034
+2328529	5.508440889
+!sample_table_end

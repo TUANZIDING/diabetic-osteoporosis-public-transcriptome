@@ -1,0 +1,32 @@
+^SERIES = GSE156061
+!Series_title = Profiling of CD14+ monocytes from humans with Type diabetes and without diabetes [RNA-Seq]
+!Series_geo_accession = GSE156061
+!Series_status = Public on Jun 23 2021
+!Series_submission_date = Aug 11 2020
+!Series_last_update_date = Jun 23 2021
+!Series_pubmed_id = 33945509
+!Series_summary = Monocyte activation by high glucose and free fatty acids promotes inflammation implicated in vascular complications associated with Type 2 diabetes (T2D). Emerging evidence shows that long non coding RNA (lncRNA)s regulate inflammation, but their  role in  T2D induced monocyte dysfunction is unclear. To examine this, we profiled the transcriptome of CD14+ monocytes from volunteers with T2D and without diabetes (n=5 each) using strand-specific RNA-seq on Illumina HiSeq 2500. Our study identified several differentially regulated lncRNAs along with coding genes involved in monocyte functions related to inflammation and monocytosis.
+!Series_overall_design = Following approved IRB protocols (at City of Hope and Baylor College of Medicine) informed consent was obtained from volunteers and fasting blood (15 ml) was collected from Control volunteers and volunteers with T2D at the Baylor College of Medicine. PBMC were isolated using Ficoll-Hypaque gradient (Sigma) and CD14+ monocytes were isolated by cell depletion with magnetic beads (Miltenyi Biotech, San Diego, CA). Total RNA was isolated from CD14+ monocytes using RNeasy mini kit and on-column DNase I digestion to eliminate genomic DNA (Qiagen). Total RNA from CD14+ human monocytes was subjected to strand-specific RNA-seq on Hi-Seq 2500 platform (Illumina, San Diego, CA).
+!Series_type = Expression profiling by high throughput sequencing
+!Series_contributor = Marpadga,A,Reddy
+!Series_contributor = Rama,,Natarajan
+!Series_contributor = Xiwei,,Wu
+!Series_sample_id = GSM4721560
+!Series_sample_id = GSM4721561
+!Series_sample_id = GSM4721562
+!Series_sample_id = GSM4721563
+!Series_sample_id = GSM4721564
+!Series_sample_id = GSM4721565
+!Series_sample_id = GSM4721566
+!Series_sample_id = GSM4721567
+!Series_sample_id = GSM4721568
+!Series_sample_id = GSM4721569
+!Series_supplementary_file = ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE156nnn/GSE156061/suppl/GSE156061_raw_counts.txt.gz
+!Series_platform_id = GPL16791
+!Series_platform_organism = Homo sapiens
+!Series_platform_taxid = 9606
+!Series_sample_organism = Homo sapiens
+!Series_sample_taxid = 9606
+!Series_relation = SubSeries of: GSE156122
+!Series_relation = BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA656558
+!Series_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRP277091

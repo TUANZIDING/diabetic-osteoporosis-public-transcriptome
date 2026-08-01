@@ -1,0 +1,69 @@
+{
+  "gene_sets": {
+    "age_rage": 100,
+    "foxo_stress": 132,
+    "insulin_igf": 137,
+    "osteoclast_differentiation": 134,
+    "protein_processing_er": 173,
+    "wnt_beta_catenin": 177
+  },
+  "datasets": {
+    "direct_DOP": {
+      "source": "direct_DOP_supplement",
+      "group_sizes": {
+        "Normal": 3,
+        "T2D": 3,
+        "DMOP": 3
+      },
+      "data_type": "supplementary RNA-seq expression CSV",
+      "genes_after_symbol_collapse": 38053,
+      "samples": 9,
+      "pathway_gene_counts": {
+        "age_rage": 94,
+        "foxo_stress": 126,
+        "insulin_igf": 125,
+        "osteoclast_differentiation": 132,
+        "protein_processing_er": 167,
+        "wnt_beta_catenin": 164
+      }
+    },
+    "GSE156061": {
+      "source": "GSE156061",
+      "group_sizes": {
+        "Control": 5,
+        "T2D": 5
+      },
+      "data_type": "GEO supplementary raw-count file as supplied",
+      "genes_after_symbol_collapse": 24822,
+      "samples": 10,
+      "pathway_gene_counts": {
+        "age_rage": 97,
+        "foxo_stress": 127,
+        "insulin_igf": 135,
+        "osteoclast_differentiation": 133,
+        "protein_processing_er": 164,
+        "wnt_beta_catenin": 174
+      }
+    },
+    "GSE62402": {
+      "source": "GSE62402",
+      "group_sizes": {
+        "Low_BMD": 5,
+        "High_BMD": 5
+      },
+      "data_type": "GEO processed log2 RMA signal",
+      "platform": "GPL5175",
+      "low_bmd_mapping": "ams_D samples mapped to low BMD from official GSM metadata",
+      "genes_after_symbol_collapse": 7240,
+      "samples": 10,
+      "pathway_gene_counts": {
+        "age_rage": 46,
+        "foxo_stress": 51,
+        "insulin_igf": 46,
+        "osteoclast_differentiation": 49,
+        "protein_processing_er": 72,
+        "wnt_beta_catenin": 73
+      }
+    }
+  }
+}

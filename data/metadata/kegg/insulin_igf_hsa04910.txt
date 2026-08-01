@@ -1,0 +1,291 @@
+ENTRY       hsa04910                    Pathway
+NAME        Insulin signaling pathway - Homo sapiens (human)
+DESCRIPTION Insulin binding to its receptor results in the tyrosine phosphorylation of insulin receptor substrates (IRS) by the insulin receptor tyrosine kinase (INSR). This allows association of IRSs with the regulatory subunit of phosphoinositide 3-kinase (PI3K). PI3K activates 3-phosphoinositide-dependent protein kinase 1 (PDK1), which activates Akt, a serine kinase. Akt in turn deactivates glycogen synthase kinase 3 (GSK-3), leading to activation of glycogen synthase (GYS) and thus glycogen synthesis. Activation of Akt also results in the translocation of GLUT4 vesicles from their intracellular pool to the plasma membrane, where they allow uptake of glucose into the cell. Akt also leads to mTOR-mediated activation of protein synthesis by eIF4 and p70S6K. The translocation of GLUT4 protein is also elicited through the CAP/Cbl/TC10 pathway, once Cbl is phosphorylated by INSR.
+            Other signal transduction proteins interact with IRS including GRB2. GRB2 is part of the cascade including SOS, RAS, RAF and MEK that leads to activation of mitogen-activated protein kinase (MAPK) and mitogenic responses in the form of gene transcription. SHC is another substrate of INSR. When tyrosine phosphorylated, SHC associates with GRB2 and can thus activate the RAS/MAPK pathway independently of IRS-1.
+CLASS       Organismal Systems; Endocrine system
+PATHWAY_MAP hsa04910  Insulin signaling pathway
+DRUG        D00085  Insulin (JAN/USP)
+            D00595  Buformin (USAN/INN)
+            D00944  Metformin hydrochloride (JP19/USP)
+            D01238  Bucladesine sodium (JAN)
+            D01896  Cilostazol (JP19/USP/INN)
+            D02206  Buformin hydrochloride (JP19)
+            D03230  Insulin human (USP/INN)
+            D03250  Insulin glargine (USAN/INN)
+            D04050  Ertiprotafib (USAN/INN)
+            D04475  Insulin aspart (USP/INN)
+            D04477  Insulin lispro (USP/INN)
+            D04537  Ingliforib (USAN/INN)
+            D04539  Insulin detemir (USAN/INN)
+            D04540  Insulin glulisine (USAN/INN)
+            D04541  Insulin human, isophane (USP)
+            D04542  Insulin human zinc (USP)
+            D04543  Insulin human zinc, extended (USP)
+            D04544  Insulin I 125 (USAN)
+            D04545  Insulin I 131 (USAN)
+            D04546  Insulin, dalanated (USAN)
+            D04547  Insulin, isophane (USP)
+            D04548  Insulin, neutral (USAN)
+            D04549  Insulin zinc, extended (USP)
+            D04550  Insulin zinc, prompt (USP)
+            D04551  Insulin zinc (USP)
+            D04966  Metformin (USAN/INN)
+            D05622  Proinsulin human (USAN)
+            D07546  Bucladesine (INN)
+            D08080  Insulin injection, biphasic isophane (BAN)
+            D08351  Phenformin (BAN)
+            D08352  Phenformin hydrochloride
+            D09727  Insulin degludec (USAN/INN)
+            D10473  Insulin peglispro (USAN/INN)
+            D11034  Insulin glargine and lixisenatide
+            D11567  Insulin degludec and liraglutide
+            D11640  Firsocostat (USAN/INN)
+            D11902  Clesacostat (USAN)
+            D11903  Clesacostat tromethamine (USAN)
+            D12304  Elraglusib (USAN)
+            D12358  Insulin icodec (USAN/INN)
+            D12912  Ersodetug (USAN/INN)
+            D13028  Insulin efsitora alfa (INN)
+            D13245  Insulin icodec (genetical recombination) and semaglutide (genetical recombination)
+ORGANISM    Homo sapiens (human) [GN:hsa]
+GENE        10000  AKT3; RAC-gamma serine/threonine-protein kinase isoform 1 [KO:K04456] [EC:2.7.11.1]
+            10211  FLOT1; flotillin-1 isoform 1 [KO:K07192]
+            10580  SORBS1; sorbin and SH3 domain-containing protein 1 isoform 3 [KO:K06086]
+            10603  SH2B2; SH2B adapter protein 2 isoform 2 [KO:K07193]
+            10891  PPARGC1A; peroxisome proliferator-activated receptor gamma coactivator 1-alpha isoform 2 [KO:K07202]
+            110117499  P3R3URF-PIK3R3; LOC110117498-PIK3R3 readthrough [KO:K02649]
+            122809  SOCS4; suppressor of cytokine signaling 4 [KO:K04697]
+            1398  CRK; adapter molecule crk isoform a [KO:K04438]
+            1399  CRKL; crk-like protein [KO:K04438]
+            163688  CALML6; calmodulin-like protein 6 isoform 1 [KO:K02183]
+            1977  EIF4E; eukaryotic translation initiation factor 4E isoform 1 [KO:K03259]
+            1978  EIF4EBP1; eukaryotic translation initiation factor 4E-binding protein 1 [KO:K07205]
+            2002  ELK1; ETS domain-containing protein Elk-1 isoform a [KO:K04375]
+            207  AKT1; RAC-alpha serine/threonine-protein kinase [KO:K04456] [EC:2.7.11.1]
+            208  AKT2; RAC-beta serine/threonine-protein kinase isoform 1 [KO:K04456] [EC:2.7.11.1]
+            2194  FASN; fatty acid synthase [KO:K00665] [EC:2.3.1.85]
+            2203  FBP1; fructose-1,6-bisphosphatase 1 [KO:K03841] [EC:3.1.3.11]
+            2308  FOXO1; forkhead box protein O1 [KO:K07201]
+            2319  FLOT2; flotillin-2 isoform 1 [KO:K07192]
+            23265  EXOC7; exocyst complex component 7 isoform 4 [KO:K07195]
+            23433  RHOQ; rho-related GTP-binding protein RhoQ [KO:K07194]
+            2475  MTOR; serine/threonine-protein kinase mTOR isoform 1 [KO:K07203] [EC:2.7.11.1]
+            253314  EIF4E1B; eukaryotic translation initiation factor 4E type 1B [KO:K03259]
+            2538  G6PC1; glucose-6-phosphatase catalytic subunit 1 isoform 1 [KO:K01084] [EC:3.1.3.9]
+            25759  SHC2; SHC-transforming protein 2 isoform 1 [KO:K17447]
+            2645  GCK; hexokinase-4 isoform 1 [KO:K12407] [EC:2.7.1.2]
+            2872  MKNK2; MAP kinase-interacting serine/threonine-protein kinase 2 isoform 2 [KO:K04372] [EC:2.7.11.1]
+            2885  GRB2; growth factor receptor-bound protein 2 isoform 1 [KO:K04364]
+            2889  RAPGEF1; rap guanine nucleotide exchange factor 1 isoform a [KO:K06277]
+            2932  GSK3B; glycogen synthase kinase-3 beta isoform 2 [KO:K03083] [EC:2.7.11.26]
+            2997  GYS1; glycogen [starch] synthase, muscle isoform 1 [KO:K00693] [EC:2.4.1.11]
+            2998  GYS2; glycogen [starch] synthase, liver [KO:K00693] [EC:2.4.1.11]
+            3098  HK1; hexokinase-1 isoform HKI [KO:K00844] [EC:2.7.1.1]
+            3099  HK2; hexokinase-2 isoform 1 [KO:K00844] [EC:2.7.1.1]
+            31  ACACA; acetyl-CoA carboxylase 1 isoform 2 [KO:K11262] [EC:6.4.1.2 6.3.4.14 2.1.3.15]
+            3101  HK3; hexokinase-3 [KO:K00844] [EC:2.7.1.1]
+            32  ACACB; acetyl-CoA carboxylase 2 isoform a [KO:K01946] [EC:6.4.1.2 6.3.4.14 2.1.3.15]
+            3265  HRAS; GTPase HRas isoform 1 [KO:K02833]
+            3551  IKBKB; inhibitor of nuclear factor kappa-B kinase subunit beta isoform 1 [KO:K07209] [EC:2.7.11.10]
+            3630  INS; insulin preproprotein [KO:K04526]
+            3632  INPP5A; inositol polyphosphate-5-phosphatase A isoform a [KO:K01106] [EC:3.1.3.56]
+            3636  INPPL1; phosphatidylinositol 3,4,5-trisphosphate 5-phosphatase 2 isoform 2 [KO:K15909] [EC:3.1.3.86]
+            3643  INSR; insulin receptor isoform Long preproprotein [KO:K04527] [EC:2.7.10.1]
+            3667  IRS1; insulin receptor substrate 1 [KO:K16172]
+            369  ARAF; serine/threonine-protein kinase A-Raf isoform 1 [KO:K08845] [EC:2.7.11.1]
+            3845  KRAS; GTPase KRas isoform a [KO:K07827]
+            3991  LIPE; hormone-sensitive lipase isoform 11 [KO:K07188] [EC:3.1.1.79]
+            399694  SHC4; SHC-transforming protein 4 [KO:K17449]
+            4893  NRAS; GTPase NRas [KO:K07828]
+            5105  PCK1; phosphoenolpyruvate carboxykinase, cytosolic [GTP] [KO:K01596] [EC:4.1.1.32]
+            5106  PCK2; phosphoenolpyruvate carboxykinase [GTP], mitochondrial isoform 1 precursor [KO:K01596] [EC:4.1.1.32]
+            5140  PDE3B; cGMP-inhibited 3',5'-cyclic phosphodiesterase 3B isoform 2 [KO:K13296] [EC:3.1.4.17]
+            51422  PRKAG2; 5'-AMP-activated protein kinase subunit gamma-2 isoform a [KO:K07200]
+            5170  PDPK1; 3-phosphoinositide-dependent protein kinase 1 isoform 1 [KO:K06276] [EC:2.7.11.1]
+            51806  CALML5; calmodulin-like protein 5 [KO:K02183]
+            5255  PHKA1; phosphorylase b kinase regulatory subunit alpha, skeletal muscle isoform isoform 1 [KO:K07190]
+            5256  PHKA2; phosphorylase b kinase regulatory subunit alpha, liver isoform isoform 1 [KO:K07190]
+            5257  PHKB; phosphorylase b kinase regulatory subunit beta isoform a [KO:K07190]
+            5260  PHKG1; phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform isoform 2 [KO:K00871] [EC:2.7.11.19]
+            5261  PHKG2; phosphorylase b kinase gamma catalytic chain, liver/testis isoform isoform 1 [KO:K00871] [EC:2.7.11.19]
+            5290  PIK3CA; phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit alpha isoform [KO:K00922] [EC:2.7.1.153]
+            5291  PIK3CB; phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit beta isoform isoform 1 [KO:K00922] [EC:2.7.1.153]
+            5293  PIK3CD; phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit delta isoform isoform 1 [KO:K00922] [EC:2.7.1.153]
+            5295  PIK3R1; phosphatidylinositol 3-kinase regulatory subunit alpha isoform 1 [KO:K02649]
+            5296  PIK3R2; phosphatidylinositol 3-kinase regulatory subunit beta [KO:K02649]
+            5313  PKLR; pyruvate kinase PKLR isoform 1 [KO:K12406] [EC:2.7.1.40]
+            53358  SHC3; SHC-transforming protein 3 [KO:K17448]
+            53632  PRKAG3; 5'-AMP-activated protein kinase subunit gamma-3 [KO:K07200]
+            5499  PPP1CA; serine/threonine-protein phosphatase PP1-alpha catalytic subunit isoform 1 [KO:K06269] [EC:3.1.3.16]
+            5500  PPP1CB; serine/threonine-protein phosphatase PP1-beta catalytic subunit isoform 1 [KO:K06269] [EC:3.1.3.16]
+            5501  PPP1CC; serine/threonine-protein phosphatase PP1-gamma catalytic subunit isoform 1 [KO:K06269] [EC:3.1.3.16]
+            5506  PPP1R3A; protein phosphatase 1 regulatory subunit 3A [KO:K07189]
+            5507  PPP1R3C; protein phosphatase 1 regulatory subunit 3C [KO:K07189]
+            5509  PPP1R3D; protein phosphatase 1 regulatory subunit 3D [KO:K07189]
+            5562  PRKAA1; 5'-AMP-activated protein kinase catalytic subunit alpha-1 isoform 1 [KO:K07198] [EC:2.7.11.31]
+            5563  PRKAA2; 5'-AMP-activated protein kinase catalytic subunit alpha-2 [KO:K07198] [EC:2.7.11.31]
+            5564  PRKAB1; 5'-AMP-activated protein kinase subunit beta-1 [KO:K07199]
+            5565  PRKAB2; 5'-AMP-activated protein kinase subunit beta-2 [KO:K07199]
+            5566  PRKACA; cAMP-dependent protein kinase catalytic subunit alpha isoform Calpha1 [KO:K04345] [EC:2.7.11.11]
+            5567  PRKACB; cAMP-dependent protein kinase catalytic subunit beta isoform 2 [KO:K04345] [EC:2.7.11.11]
+            5568  PRKACG; cAMP-dependent protein kinase catalytic subunit gamma [KO:K04345] [EC:2.7.11.11]
+            5571  PRKAG1; 5'-AMP-activated protein kinase subunit gamma-1 isoform 1 [KO:K07200]
+            5573  PRKAR1A; cAMP-dependent protein kinase type I-alpha regulatory subunit isoform a [KO:K04739]
+            5575  PRKAR1B; cAMP-dependent protein kinase type I-beta regulatory subunit [KO:K04739]
+            5576  PRKAR2A; cAMP-dependent protein kinase type II-alpha regulatory subunit isoform a [KO:K04739]
+            5577  PRKAR2B; cAMP-dependent protein kinase type II-beta regulatory subunit [KO:K04739]
+            5584  PRKCI; protein kinase C iota type [KO:K06069] [EC:2.7.11.13]
+            5590  PRKCZ; protein kinase C zeta type isoform 1 [KO:K18952] [EC:2.7.11.13]
+            5594  MAPK1; mitogen-activated protein kinase 1 [KO:K04371] [EC:2.7.11.24]
+            5595  MAPK3; mitogen-activated protein kinase 3 isoform 1 [KO:K04371] [EC:2.7.11.24]
+            5599  MAPK8; mitogen-activated protein kinase 8 isoform alpha2 [KO:K04440] [EC:2.7.11.24]
+            5601  MAPK9; mitogen-activated protein kinase 9 isoform alpha2 [KO:K04440] [EC:2.7.11.24]
+            5602  MAPK10; mitogen-activated protein kinase 10 isoform 1 [KO:K04440] [EC:2.7.11.24]
+            5604  MAP2K1; dual specificity mitogen-activated protein kinase kinase 1 isoform 1 [KO:K04368] [EC:2.7.12.2]
+            5605  MAP2K2; dual specificity mitogen-activated protein kinase kinase 2 isoform 1 [KO:K04369] [EC:2.7.12.2]
+            572  BAD; bcl2-associated agonist of cell death [KO:K02158]
+            57521  RPTOR; regulatory-associated protein of mTOR isoform 1 [KO:K07204]
+            5770  PTPN1; tyrosine-protein phosphatase non-receptor type 1 isoform 1 [KO:K05696] [EC:3.1.3.48]
+            57818  G6PC2; glucose-6-phosphatase 2 isoform 1 [KO:K01084] [EC:3.1.3.9]
+            5792  PTPRF; receptor-type tyrosine-protein phosphatase F isoform 1 precursor [KO:K05695] [EC:3.1.3.48]
+            5834  PYGB; glycogen phosphorylase, brain form [KO:K00688] [EC:2.4.1.1]
+            5836  PYGL; glycogen phosphorylase, liver form isoform 1 [KO:K00688] [EC:2.4.1.1]
+            5837  PYGM; glycogen phosphorylase, muscle form isoform 1 [KO:K00688] [EC:2.4.1.1]
+            5894  RAF1; RAF proto-oncogene serine/threonine-protein kinase isoform b [KO:K04366] [EC:2.7.11.1]
+            6009  RHEB; GTP-binding protein Rheb [KO:K07208]
+            6194  RPS6; small ribosomal subunit protein eS6 [KO:K02991]
+            6198  RPS6KB1; ribosomal protein S6 kinase beta-1 isoform a [KO:K04688] [EC:2.7.11.1]
+            6199  RPS6KB2; ribosomal protein S6 kinase beta-2 [KO:K04688] [EC:2.7.11.1]
+            6464  SHC1; SHC-transforming protein 1 isoform 1 [KO:K06279]
+            6517  SLC2A4; solute carrier family 2, facilitated glucose transporter member 4 [KO:K07191]
+            6654  SOS1; son of sevenless homolog 1 isoform 1 [KO:K03099]
+            6655  SOS2; son of sevenless homolog 2 isoform 1 [KO:K03099]
+            6720  SREBF1; sterol regulatory element-binding protein 1 isoform 2 [KO:K07197]
+            673  BRAF; serine/threonine-protein kinase B-raf isoform 1 [KO:K04365] [EC:2.7.11.1]
+            7248  TSC1; hamartin isoform 1 [KO:K07206]
+            7249  TSC2; tuberin isoform 1 [KO:K07207]
+            79660  PPP1R3B; protein phosphatase 1 regulatory subunit 3B [KO:K07189]
+            801  CALM1; calmodulin-1 isoform 2 [KO:K02183]
+            80201  HKDC1; hexokinase HKDC1 [KO:K00844] [EC:2.7.1.1]
+            805  CALM2; calmodulin-2 isoform 2 [KO:K02183]
+            808  CALM3; calmodulin-3 isoform 1 [KO:K02183]
+            810  CALML3; calmodulin-like protein 3 [KO:K02183]
+            8471  IRS4; insulin receptor substrate 4 isoform 1 [KO:K17446]
+            8503  PIK3R3; phosphatidylinositol 3-kinase regulatory subunit gamma isoform 1 [KO:K02649]
+            8569  MKNK1; MAP kinase-interacting serine/threonine-protein kinase 1 isoform 1 [KO:K04372] [EC:2.7.11.1]
+            8651  SOCS1; suppressor of cytokine signaling 1 [KO:K04694]
+            8660  IRS2; insulin receptor substrate 2 [KO:K07187]
+            867  CBL; E3 ubiquitin-protein ligase CBL [KO:K04707] [EC:2.3.2.27]
+            868  CBLB; E3 ubiquitin-protein ligase CBL-B isoform b [KO:K22517] [EC:2.3.2.27]
+            8789  FBP2; fructose-1,6-bisphosphatase isozyme 2 [KO:K03841] [EC:3.1.3.11]
+            8835  SOCS2; suppressor of cytokine signaling 2 [KO:K04695]
+            89801  PPP1R3F; protein phosphatase 1 regulatory subunit 3F isoform 1 [KO:K17453]
+            9021  SOCS3; suppressor of cytokine signaling 3 [KO:K04696]
+            90673  PPP1R3E; protein phosphatase 1 regulatory subunit 3E [KO:K07189]
+            91860  CALML4; calmodulin-like protein 4 isoform 1 [KO:K02183]
+            92579  G6PC3; glucose-6-phosphatase 3 isoform 1 [KO:K01084] [EC:3.1.3.9]
+            9322  TRIP10; cdc42-interacting protein 4 isoform 1 [KO:K07196]
+            9470  EIF4E2; eukaryotic translation initiation factor 4E type 2 isoform A [KO:K03259]
+COMPOUND    C00031  D-Glucose
+            C00369  Starch
+            C00575  3',5'-Cyclic AMP
+            C05981  Phosphatidylinositol-3,4,5-trisphosphate
+REFERENCE   PMID:14635525
+  AUTHORS   Ogawa W, Kasuga M.
+  TITLE     [Mechanism of insulin action and diabetes mellitus]
+  JOURNAL   Seikagaku 75:1332-44 (2003)
+REFERENCE   PMID:11282018
+  AUTHORS   Bevan P.
+  TITLE     Insulin signalling.
+  JOURNAL   J Cell Sci 114:1429-30 (2001)
+REFERENCE   PMID:12867054
+  AUTHORS   Kanzaki M, Pessin JE.
+  TITLE     Insulin signaling: GLUT4 vesicles exit via the exocyst.
+  JOURNAL   Curr Biol 13:R574-6 (2003)
+            DOI:10.1016/S0960-9822(03)00478-0
+REFERENCE   PMID:10196204
+  AUTHORS   Moodie SA, Alleman-Sposeto J, Gustafson TA.
+  TITLE     Identification of the APS protein as a novel insulin receptor substrate.
+  JOURNAL   J Biol Chem 274:11186-93 (1999)
+            DOI:10.1074/jbc.274.16.11186
+REFERENCE   PMID:15733744
+  AUTHORS   Gual P, Le Marchand-Brustel Y, Tanti JF.
+  TITLE     Positive and negative regulation of insulin signaling through IRS-1 phosphorylation.
+  JOURNAL   Biochimie 87:99-109 (2005)
+            DOI:10.1016/j.biochi.2004.10.019
+REFERENCE   PMID:9748166
+  AUTHORS   Le Good JA, Ziegler WH, Parekh DB, Alessi DR, Cohen P, Parker PJ.
+  TITLE     Protein kinase C isotypes controlled by phosphoinositide 3-kinase through the protein kinase PDK1.
+  JOURNAL   Science 281:2042-5 (1998)
+            DOI:10.1126/science.281.5385.2042
+REFERENCE   PMID:11742412
+  AUTHORS   Saltiel AR, Kahn CR.
+  TITLE     Insulin signalling and the regulation of glucose and lipid metabolism.
+  JOURNAL   Nature 414:799-806 (2001)
+            DOI:10.1038/414799a
+REFERENCE   PMID:15624019
+  AUTHORS   Inoki K, Corradetti MN, Guan KL.
+  TITLE     Dysregulation of the TSC-mTOR pathway in human disease.
+  JOURNAL   Nat Genet 37:19-24 (2005)
+            DOI:10.1038/ng1494
+REFERENCE   PMID:16288289
+  AUTHORS   Ruggero D, Sonenberg N.
+  TITLE     The Akt of translational control.
+  JOURNAL   Oncogene 24:7426-34 (2005)
+            DOI:10.1038/sj.onc.1209098
+REFERENCE   PMID:10567225
+  AUTHORS   Nave BT, Ouwens M, Withers DJ, Alessi DR, Shepherd PR.
+  TITLE     Mammalian target of rapamycin is a direct target for protein kinase B: identification of a convergence point for opposing effects of insulin and amino-acid deficiency on protein translation.
+  JOURNAL   Biochem J 344 Pt 2:427-31 (1999)
+            DOI:10.1042/bj3440427
+REFERENCE   PMID:9445476
+  AUTHORS   Pullen N, Dennis PB, Andjelkovic M, Dufner A, Kozma SC, Hemmings BA, Thomas G.
+  TITLE     Phosphorylation and activation of p70s6k by PDK1.
+  JOURNAL   Science 279:707-10 (1998)
+            DOI:10.1126/science.279.5351.707
+REFERENCE   PMID:9609110
+  AUTHORS   Ogawa W, Matozaki T, Kasuga M.
+  TITLE     Role of binding proteins to IRS-1 in insulin signalling.
+  JOURNAL   Mol Cell Biochem 182:13-22 (1998)
+REFERENCE   PMID:9609111
+  AUTHORS   Ceresa BP, Pessin JE.
+  TITLE     Insulin regulation of the Ras activation/inactivation cycle.
+  JOURNAL   Mol Cell Biochem 182:23-9 (1998)
+REFERENCE   PMID:15229476
+  AUTHORS   Pollak MN, Schernhammer ES, Hankinson SE.
+  TITLE     Insulin-like growth factors and neoplasia.
+  JOURNAL   Nat Rev Cancer 4:505-18 (2004)
+            DOI:10.1038/nrc1387
+REFERENCE   PMID:9346240
+  AUTHORS   Datta SR, Dudek H, Tao X, Masters S, Fu H, Gotoh Y, Greenberg ME.
+  TITLE     Akt phosphorylation of BAD couples survival signals to the cell-intrinsic death machinery.
+  JOURNAL   Cell 91:231-41 (1997)
+            DOI:10.1016/S0092-8674(00)80405-5
+REFERENCE   PMID:17344645
+  AUTHORS   Ferre P, Foufelle F
+  TITLE     SREBP-1c transcription factor and lipid homeostasis: clinical perspective.
+  JOURNAL   Horm Res 68:72-82 (2007)
+            DOI:10.1159/000100426
+REFERENCE   PMID:18291668
+  AUTHORS   Raghow R, Yellaturu C, Deng X, Park EA, Elam MB
+  TITLE     SREBPs: the crossroads of physiological and pathological lipid homeostasis.
+  JOURNAL   Trends Endocrinol Metab 19:65-73 (2008)
+            DOI:10.1016/j.tem.2007.10.009
+REFERENCE   PMID:11343120
+  AUTHORS   Clement S, Krause U, Desmedt F, Tanti JF, Behrends J, Pesesse X, Sasaki T, Penninger J, Doherty M, Malaisse W, Dumont JE, Le Marchand-Brustel Y, Erneux C, Hue L, Schurmans S
+  TITLE     The lipid phosphatase SHIP2 controls insulin sensitivity.
+  JOURNAL   Nature 409:92-7 (2001)
+            DOI:10.1038/35051094
+REFERENCE   PMID:12791379
+  AUTHORS   Backers K, Blero D, Paternotte N, Zhang J, Erneux C
+  TITLE     The termination of PI3K signalling by SHIP1 and SHIP2 inositol 5-phosphatases.
+  JOURNAL   Adv Enzyme Regul 43:15-28 (2003)
+            DOI:10.1016/S0065-2571(02)00043-2
+REL_PATHWAY hsa00010  Glycolysis / Gluconeogenesis
+            hsa00061  Fatty acid biosynthesis
+            hsa00500  Starch and sucrose metabolism
+            hsa04010  MAPK signaling pathway
+            hsa04070  Phosphatidylinositol signaling system
+            hsa04210  Apoptosis
+KO_PATHWAY  ko04910
+///

@@ -1,0 +1,3 @@
+reference_contrast,proxy_contrast,n_pathways,spearman_rho,spearman_p_exploratory
+DMOP_vs_Normal,T2D_vs_Control,6,-0.2571428571428572,0.6227871720116618
+DMOP_vs_Normal,Low_BMD_vs_High_BMD,6,0.7714285714285715,0.07239650145772594

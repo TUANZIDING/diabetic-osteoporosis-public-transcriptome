@@ -1,0 +1,137 @@
+{
+  "run_id": "run_99ed0df5bd7b4845",
+  "retrieved_at": "2026-08-01",
+  "data_classification": "PUBLIC",
+  "download_policy": "Only files with successful format/integrity checks were used in the first-pass analysis; interrupted downloads were retained with .partial suffix and excluded.",
+  "sources": [
+    {
+      "source_id": "direct_DOP_supplement",
+      "evidence_tier": "tier_1_direct_discovery",
+      "official_source": "https://www.nature.com/articles/s41598-025-89235-2",
+      "file_url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41598-025-89235-2/MediaObjects/41598_2025_89235_MOESM2_ESM.csv",
+      "sha256": "6fedd8df44a385528bdcd14ec785ecf12881bc2753d5f4855befec79a05409a2",
+      "sample_structure": "Normal n=3, T2D n=3, DMOP n=3",
+      "status": "usable_discovery",
+      "limits": "Small supplementary human dataset; sample identifiers and clinical covariates require separate verification before any covariate-adjusted model."
+    },
+    {
+      "source_id": "GSE156061",
+      "evidence_tier": "tier_2_proxy_validation_diabetes",
+      "official_source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE156061",
+      "file_url": "https://www.ncbi.nlm.nih.gov/geo/download/?acc=GSE156061&format=file&file=GSE156061_raw_counts.txt.gz",
+      "sha256": "49664fdcfddcb6283297d89796c24da24dc26837fba65ec2f0b19403494b7414",
+      "sample_structure": "CD14+ monocytes; control n=5, T2D n=5",
+      "status": "usable_proxy",
+      "limits": "No osteoporosis or BMD phenotype; cannot be called direct DOP validation."
+    },
+    {
+      "source_id": "GSE62402",
+      "evidence_tier": "tier_2_proxy_validation_low_BMD",
+      "official_source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE62402",
+      "file_url": "https://www.ncbi.nlm.nih.gov/geo/download/?acc=GSE62402&format=file&file=GSE62402_log2_RMA_with_foldchange.txt.gz",
+      "sha256": "620aee2c07f7844923aa1c3905ca91bcb6c44627a40d3ceb72c6e7e91abef7fd",
+      "platform_annotation": "data/metadata/GPL5175_full.txt",
+      "sample_structure": "Peripheral blood monocytes; high hip BMD n=5, low hip BMD n=5",
+      "status": "usable_proxy",
+      "limits": "No diabetes phenotype; low-BMD proxy only. Probe-to-symbol mapping uses the first valid GPL5175 gene assignment."
+    },
+    {
+      "source_id": "GSE180504",
+      "evidence_tier": "tier_2_orthogonal_validation_diabetic_bone_cell_context",
+      "official_source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE180504",
+      "file_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE180nnn/GSE180504/suppl/GSE180504_RawCounts_ProcessedDESeq2.txt.gz",
+      "sha256": "7a875b6646ad2ad35bcc08b8f2b4aaab23da47a2d35eb4f0fd2978b5645468d9",
+      "sample_structure": "Human bone-marrow stromal cells differentiated toward osteoblasts in lean, obese, or T2D serum; 2 lean, 2 obese, 2 T2D samples",
+      "status": "usable_orthogonal_validation",
+      "limits": "T2D-serum osteogenic context, not a direct DOP patient cohort; n=2 per analysed group and no patient-level adjustment."
+    },
+    {
+      "source_id": "GSE56815",
+      "evidence_tier": "tier_2_orthogonal_validation_low_BMD",
+      "official_source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE56815",
+      "file_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE56nnn/GSE56815/matrix/GSE56815_series_matrix.txt.gz",
+      "sha256": "e591e614d8e7068e4b171d2d7dd7d520aeb0060305c6f9e94e76120ff4d993e7",
+      "platform_annotation": "data/metadata/GPL96.annot.gz; SHA-256 88e0b22362bac779eb220b3b185c80faa6510a92b9358eaad159a561ab4351c4",
+      "sample_structure": "Blood monocytes from 40 high-hip-BMD and 40 low-hip-BMD women, stratified by pre/postmenopausal status",
+      "status": "usable_orthogonal_validation",
+      "limits": "No diabetes phenotype; low-BMD proxy only. Primary score contrast was adjusted for menopausal status using an OLS coefficient."
+    },
+    {
+      "source_id": "GSE189005",
+      "evidence_tier": "tier_2_proxy_context_only",
+      "official_source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE189005",
+      "file_url": "https://www.ncbi.nlm.nih.gov/geo/download/?acc=GSE189005&format=file&file=GSE189005_Analysis_results-RNA.tar.gz",
+      "sha256": "e32c6f120d041ca5ed5ee08929bbdf1896e4871294ba2cd6c1bb5b9e56b010ed",
+      "sample_structure": "Whole blood; diabetes with/without complications; detailed sample metadata still needs harmonization",
+      "status": "downloaded_context_only",
+      "limits": "No bone phenotype; archive contains author analysis outputs rather than a clean expression matrix for the primary endpoint."
+    },
+    {
+      "source_id": "GSE169396",
+      "evidence_tier": "tier_3_cell_localization",
+      "official_source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE169396",
+      "status": "partial_reference_localization",
+      "verified_sample": "GSM5201883 / S1",
+      "verified_files": [
+        {
+          "sha256": "81d72290f60de4246206c103de6fbc98dcee686097d413d95a1a631a23981872"
+        },
+        {
+          "sha256": "c462964b7f7705cdbda6073c784085630ceb0a005af7e96c26a6f55f8d905abf"
+        },
+        {
+          "sha256": "51bce7809af25bdab5c79a500b86b82589fab14d60a782889d65d99fee3d2908"
+        }
+      ],
+      "status_detail": "Marker-assisted coarse localization completed on one integrity-verified sample: 5,538 raw cells, 5,131 retained cells.",
+      "limits": "The other three matrix downloads remain incomplete; this is reference-atlas localization only and not DOP disease validation."
+    },
+    {
+      "source_id": "GSE100609",
+      "evidence_tier": "tier_2_proxy_validation_low_BMD",
+      "official_source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE100609",
+      "status": "excluded_incomplete_download",
+      "limits": "gzip integrity check failed after transfer interruption; no values were used."
+    },
+    {
+      "source_id": "GSE221521",
+      "evidence_tier": "tier_2_proxy_validation_diabetes",
+      "official_source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE221521",
+      "status": "excluded_incomplete_download",
+      "limits": "The 55.9 MB processed file was interrupted by the transfer channel and failed gzip validation; it was not used."
+    },
+    {
+      "source_id": "GSE230665",
+      "evidence_tier": "tier_2_proxy_validation_osteoporosis",
+      "official_source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE230665",
+      "status": "pending_acquisition",
+      "limits": "Raw microarray package was not downloaded in this first pass; GSE62402 supplies the initial low-BMD proxy."
+    }
+  ],
+  "pathway_sources": {
+    "age_rage": "https://rest.kegg.jp/get/hsa04933",
+    "foxo_stress": "https://rest.kegg.jp/get/hsa04068",
+    "insulin_igf": "https://rest.kegg.jp/get/hsa04910",
+    "osteoclast_differentiation": "https://rest.kegg.jp/get/hsa04380",
+    "protein_processing_er": "https://rest.kegg.jp/get/hsa04141",
+    "wnt_beta_catenin": "https://rest.kegg.jp/get/hsa04310"
+  },
+  "first_pass_analysis": {
+    "usable_datasets": [
+      "direct_DOP_supplement",
+      "GSE156061",
+      "GSE62402",
+      "GSE180504",
+      "GSE56815"
+    ],
+    "endpoint": "within-dataset gene-set activity z-score and direction of group contrast",
+    "completed_additional_layer": "coarse cell-type localization in the one integrity-verified GSE169396 S1 sample; not disease validation; orthogonal public validation in GSE180504 and GSE56815",
+    "not_done": [
+      "covariate adjustment",
+      "individual-gene diagnostic modeling",
+      "causal inference",
+      "drug prediction",
+      "complete four-sample GSE169396 integration"
+    ]
+  }
+}

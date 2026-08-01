@@ -1,0 +1,25 @@
+^SERIES = GSE169396
+!Series_title = Single-cell RNA sequencing of human femoral head in vivo
+!Series_geo_accession = GSE169396
+!Series_status = Public on Mar 24 2021
+!Series_submission_date = Mar 23 2021
+!Series_last_update_date = Feb 14 2025
+!Series_pubmed_id = 34111027
+!Series_pubmed_id = 39817519
+!Series_summary = The homeostasis of bone metabolism depends on the coupling and precise regulation of various types of cells in bone tissue. However, the communication and interaction between bone tissue cells at the single-cell level remains poorly understood. Thus, we performed single-cell RNA sequencing (scRNA-seq) on the primary human femoral head tissue cells (FHTCs). Nine cell types were identified in 26,574 primary human (FHTCs), including granulocytes, T cells, monocytes, B cells, red blood cells, osteoblastic lineage cells, endothelial cells, endothelial progenitor cells (EPCs) and plasmacytoid dendritic cells. We identified serine protease 23 (PRSS23) and matrix remodeling associated protein 8 (MXRA8) as novel bone metabolism-related genes. Additionally, we found that several subtypes of monocytes, T cells and B cells were related to bone metabolism. Cell-cell communication analysis showed that collagen, chemokine, transforming growth factor and their ligands have significant roles in the crosstalks between FHTCs. In particular, EPCs communicated with osteoblastic lineage cells closely via the "COL2A1-ITGB1" pair. Collectively, this study provided an initial characterization of the cellular composition of the human FHTCs and the complex crosstalks between them at the single-cell level. It is a unique starting resource for in-depth insights into bone metabolism.
+!Series_overall_design = Applied scRNA-seq technology to characterize cellular heterogeneity at single-cell level in freshly isolated human femoral head tissue cells.
+!Series_type = Expression profiling by high throughput sequencing
+!Series_contributor = Hong-Wen,,Deng
+!Series_contributor = Xiang,,Qiu
+!Series_sample_id = GSM5201883
+!Series_sample_id = GSM5201884
+!Series_sample_id = GSM5201885
+!Series_sample_id = GSM5201886
+!Series_supplementary_file = ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE169nnn/GSE169396/suppl/GSE169396_RAW.tar
+!Series_platform_id = GPL11154
+!Series_platform_organism = Homo sapiens
+!Series_platform_taxid = 9606
+!Series_sample_organism = Homo sapiens
+!Series_sample_taxid = 9606
+!Series_relation = BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA716518
+!Series_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRP311773

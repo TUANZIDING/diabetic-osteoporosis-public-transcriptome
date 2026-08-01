@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code or derived tables, please cite the repository release and the associated manuscript."
+title: "Diabetic osteoporosis public-transcriptome reanalysis"
+type: software
+version: "0.2.0"
+date-released: "2026-08-01"
+repository-code: "https://github.com/TUANZIDING/diabetic-osteoporosis-public-transcriptome"
+license: MIT
+authors:
+  - family-names: Pan
+    given-names: Jingshi
+    affiliation: "Department of Trauma Surgery, Affiliated Hospital of Jiangnan University"
+  - family-names: Ding
+    given-names: Lingtao
+    affiliation: "Department of Trauma Surgery, Affiliated Hospital of Jiangnan University"
+  - family-names: Ding
+    given-names: Haixiang
+    affiliation: "Department of Trauma Surgery, Affiliated Hospital of Jiangnan University"
+abstract: >-
+  Reproducible code and derived non-identifying outputs for an evidence-graded
+  public-transcriptome reanalysis of diabetic osteoporosis, separating direct
+  discovery from diabetes-only, low-BMD, orthogonal, and reference-localization
+  evidence tiers.
+keywords:
+  - diabetic osteoporosis
+  - type 2 diabetes
+  - bone metabolism
+  - transcriptomics
+  - pathway analysis
+  - reproducibility

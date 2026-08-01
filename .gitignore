@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+data/raw/
+*.partial
+*.oversized.partial
+*.full.partial
+*.swp

@@ -1,0 +1,36 @@
+{
+  "datasets": [
+    {
+      "source": "GSE180504",
+      "role": "orthogonal_diabetic_bone_cell_context",
+      "groups": {
+        "Lean": 2,
+        "T2D": 2
+      },
+      "expression_columns": [
+        "rlog_ Lean_1",
+        "rlog_ Lean_2",
+        "rlog_ Obese_1",
+        "rlog_ Obese_2",
+        "rlog_ T2D_1",
+        "rlog_ T2D_2"
+      ]
+    },
+    {
+      "source": "GSE56815",
+      "role": "orthogonal_low_BMD_validation",
+      "groups": {
+        "high_bmd": 40,
+        "low_bmd": 40
+      },
+      "menopause": {
+        "postmenopausal": 40,
+        "premenopausal": 40
+      },
+      "platform": "GPL96",
+      "annotation": "GPL96.annot.gz; first valid Gene symbol assignment"
+    }
+  ],
+  "scope": "orthogonal public validation; neither dataset is direct DOP validation",
+  "analysis": "within-dataset pathway z-score; exact permutation/bootstrap for GSE180504; menopause-adjusted OLS for GSE56815"
+}

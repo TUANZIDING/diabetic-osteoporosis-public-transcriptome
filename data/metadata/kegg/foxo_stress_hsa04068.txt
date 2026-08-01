@@ -1,0 +1,268 @@
+ENTRY       hsa04068                    Pathway
+NAME        FoxO signaling pathway - Homo sapiens (human)
+DESCRIPTION The forkhead box O (FOXO) family of transcription factors regulates the expression of genes in cellular physiological events including apoptosis, cell-cycle control, glucose metabolism, oxidative stress resistance, and longevity. A central regulatory mechanism of FOXO proteins is phosphorylation by the serine-threonine kinase Akt/protein kinase B (Akt/PKB), downstream of phosphatidylinositol 3-kinase (PI3K), in response to insulin or several growth factors. Phosphorylation at three conserved residues results in the export of FOXO proteins from the nucleus to the cytoplasm, thereby decreasing expression of FOXO target genes. In contrast, the stress-activated c-Jun N-terminal kinase (JNK) and the energy sensing AMP-activated protein kinase (AMPK), upon oxidative and nutrient stress stimuli phosphorylate and activate FoxOs. Aside from PKB, JNK and AMPK, FOXOs are regulated by multiple players through several post-translational modifications, including phosphorylation, but also acetylation, methylation and ubiquitylation.
+CLASS       Environmental Information Processing; Signal transduction
+PATHWAY_MAP hsa04068  FoxO signaling pathway
+DRUG        D09680  Teprotumumab (USAN/INN)
+            D11322  Umbralisib (USAN/INN)
+            D11323  Umbralisib tosylate (USAN)
+            D12291  Tovorafenib (JAN/USAN/INN)
+            D12394  Inobrodib (USAN)
+            D12768  Ficerafusp alfa (USAN)
+            D12771  Mocravimod (USAN/INN)
+            D12772  Mocravimod hydrochloride (USAN)
+            D12924  Pocenbrodib (USAN/INN)
+            D12925  Pocenbrodib hydrochloride (USAN)
+            D13010  Lartesertib (USAN/INN)
+            D13132  Flezurafenib (USAN/INN)
+            D13276  Elegrobart (USAN/INN)
+            D13288  Toviblideg (USAN)
+DBLINKS     GO: 0009267
+ORGANISM    Homo sapiens (human) [GN:hsa]
+GENE        10000  AKT3; RAC-gamma serine/threonine-protein kinase isoform 1 [KO:K04456] [EC:2.7.11.1]
+            100132074  FOXO6; forkhead box protein O6 [KO:K17847]
+            10018  BCL2L11; bcl-2-like protein 11 isoform 1 [KO:K16341]
+            100533105  C8orf44-SGK3; serine/threonine-protein kinase Sgk3 [KO:K13304] [EC:2.7.11.1]
+            10110  SGK2; serine/threonine-protein kinase Sgk2 [KO:K13303] [EC:2.7.11.1]
+            1017  CDK2; cyclin-dependent kinase 2 isoform 1 [KO:K02206] [EC:2.7.11.22]
+            1026  CDKN1A; cyclin-dependent kinase inhibitor 1 isoform 1 [KO:K06625]
+            1027  CDKN1B; cyclin-dependent kinase inhibitor 1B [KO:K06624]
+            102800317  TPTEP2-CSNK1E; casein kinase I isoform epsilon [KO:K08960] [EC:2.7.11.1]
+            1030  CDKN2B; cyclin-dependent kinase 4 inhibitor B isoform 1 [KO:K04685]
+            1032  CDKN2D; cyclin-dependent kinase 4 inhibitor D [KO:K06623]
+            10365  KLF2; Krueppel-like factor 2 [KO:K17845]
+            10733  PLK4; serine/threonine-protein kinase PLK4 isoform 1 [KO:K08863] [EC:2.7.11.21]
+            10769  PLK2; serine/threonine-protein kinase PLK2 isoform 1 [KO:K08861] [EC:2.7.11.21]
+            10912  GADD45G; growth arrest and DNA damage-inducible protein GADD45 gamma [KO:K04402]
+            110117499  P3R3URF-PIK3R3; LOC110117498-PIK3R3 readthrough [KO:K02649]
+            11067  DEPP1; protein DEPP1 [KO:K27679]
+            11337  GABARAP; gamma-aminobutyric acid receptor-associated protein [KO:K08341]
+            11345  GABARAPL2; gamma-aminobutyric acid receptor-associated protein-like 2 [KO:K08341]
+            1147  CHUK; inhibitor of nuclear factor kappa-B kinase subunit alpha isoform 1 [KO:K04467] [EC:2.7.11.10]
+            114907  FBXO32; F-box only protein 32 isoform 1 [KO:K10305]
+            116986  AGAP2; arf-GAP with GTPase, ANK repeat and PH domain-containing protein 2 isoform PIKE-L [KO:K17848]
+            1263  PLK3; serine/threonine-protein kinase PLK3 [KO:K08862] [EC:2.7.11.21]
+            1387  CREBBP; CREB-binding protein isoform a [KO:K04498] [EC:2.3.1.48]
+            1432  MAPK14; mitogen-activated protein kinase 14 isoform 2 [KO:K04441] [EC:2.7.11.24]
+            1454  CSNK1E; casein kinase I isoform epsilon [KO:K08960] [EC:2.7.11.1]
+            1647  GADD45A; growth arrest and DNA damage-inducible protein GADD45 alpha isoform 1 [KO:K04402]
+            1901  S1PR1; sphingosine 1-phosphate receptor 1 [KO:K04288]
+            1950  EGF; pro-epidermal growth factor isoform 1 preproprotein [KO:K04357]
+            1956  EGFR; epidermal growth factor receptor isoform a precursor [KO:K04361] [EC:2.7.10.1]
+            2033  EP300; histone acetyltransferase p300 isoform 1 [KO:K04498] [EC:2.3.1.48]
+            207  AKT1; RAC-alpha serine/threonine-protein kinase [KO:K04456] [EC:2.7.11.1]
+            208  AKT2; RAC-beta serine/threonine-protein kinase isoform 1 [KO:K04456] [EC:2.7.11.1]
+            2290  FOXG1; forkhead box protein G1 [KO:K09385]
+            2308  FOXO1; forkhead box protein O1 [KO:K07201]
+            2309  FOXO3; forkhead box protein O3 isoform 1 [KO:K09408]
+            23411  SIRT1; NAD-dependent protein deacetylase sirtuin-1 isoform a [KO:K11411] [EC:2.3.1.286]
+            23678  SGK3; serine/threonine-protein kinase Sgk3 isoform 1 [KO:K13304] [EC:2.7.11.1]
+            23710  GABARAPL1; gamma-aminobutyric acid receptor-associated protein-like 1 isoform 2 [KO:K08341]
+            2538  G6PC1; glucose-6-phosphatase catalytic subunit 1 isoform 1 [KO:K01084] [EC:3.1.3.9]
+            26260  FBXO25; F-box only protein 25 isoform 1 [KO:K10305]
+            2885  GRB2; growth factor receptor-bound protein 2 isoform 1 [KO:K04364]
+            2911  GRM1; metabotropic glutamate receptor 1 isoform alpha precursor [KO:K04603]
+            3265  HRAS; GTPase HRas isoform 1 [KO:K02833]
+            3276  PRMT1; protein arginine N-methyltransferase 1 isoform 1 [KO:K11434] [EC:2.1.1.319]
+            3479  IGF1; insulin-like growth factor 1 isoform 3 preproprotein [KO:K05459]
+            3480  IGF1R; insulin-like growth factor 1 receptor isoform 1 precursor [KO:K05087] [EC:2.7.10.1]
+            3551  IKBKB; inhibitor of nuclear factor kappa-B kinase subunit beta isoform 1 [KO:K07209] [EC:2.7.11.10]
+            356  FASLG; tumor necrosis factor ligand superfamily member 6 isoform 1 [KO:K04389]
+            3569  IL6; interleukin-6 isoform 1 precursor [KO:K05405]
+            3575  IL7R; interleukin-7 receptor subunit alpha isoform 1 precursor [KO:K05072]
+            3586  IL10; interleukin-10 isoform 1 precursor [KO:K05443]
+            3630  INS; insulin preproprotein [KO:K04526]
+            3643  INSR; insulin receptor isoform Long preproprotein [KO:K04527] [EC:2.7.10.1]
+            3667  IRS1; insulin receptor substrate 1 [KO:K16172]
+            369  ARAF; serine/threonine-protein kinase A-Raf isoform 1 [KO:K08845] [EC:2.7.11.1]
+            3845  KRAS; GTPase KRas isoform a [KO:K07827]
+            4088  SMAD3; mothers against decapentaplegic homolog 3 isoform 1 [KO:K23605]
+            4089  SMAD4; mothers against decapentaplegic homolog 4 isoform a [KO:K04501]
+            4193  MDM2; E3 ubiquitin-protein ligase Mdm2 isoform 2 [KO:K06643] [EC:2.3.2.27]
+            4303  FOXO4; forkhead box protein O4 isoform 1 [KO:K12358]
+            4616  GADD45B; growth arrest and DNA damage-inducible protein GADD45 beta [KO:K04402]
+            472  ATM; serine-protein kinase ATM isoform a [KO:K04728] [EC:2.7.11.1]
+            4893  NRAS; GTPase NRas [KO:K07828]
+            5105  PCK1; phosphoenolpyruvate carboxykinase, cytosolic [GTP] [KO:K01596] [EC:4.1.1.32]
+            5106  PCK2; phosphoenolpyruvate carboxykinase [GTP], mitochondrial isoform 1 precursor [KO:K01596] [EC:4.1.1.32]
+            51422  PRKAG2; 5'-AMP-activated protein kinase subunit gamma-2 isoform a [KO:K07200]
+            5170  PDPK1; 3-phosphoinositide-dependent protein kinase 1 isoform 1 [KO:K06276] [EC:2.7.11.1]
+            51701  NLK; serine/threonine-protein kinase NLK [KO:K04468] [EC:2.7.11.24]
+            5290  PIK3CA; phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit alpha isoform [KO:K00922] [EC:2.7.1.153]
+            5291  PIK3CB; phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit beta isoform isoform 1 [KO:K00922] [EC:2.7.1.153]
+            5293  PIK3CD; phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit delta isoform isoform 1 [KO:K00922] [EC:2.7.1.153]
+            5295  PIK3R1; phosphatidylinositol 3-kinase regulatory subunit alpha isoform 1 [KO:K02649]
+            5296  PIK3R2; phosphatidylinositol 3-kinase regulatory subunit beta [KO:K02649]
+            5347  PLK1; serine/threonine-protein kinase PLK1 [KO:K06631] [EC:2.7.11.21]
+            53632  PRKAG3; 5'-AMP-activated protein kinase subunit gamma-3 [KO:K07200]
+            5562  PRKAA1; 5'-AMP-activated protein kinase catalytic subunit alpha-1 isoform 1 [KO:K07198] [EC:2.7.11.31]
+            5563  PRKAA2; 5'-AMP-activated protein kinase catalytic subunit alpha-2 [KO:K07198] [EC:2.7.11.31]
+            5564  PRKAB1; 5'-AMP-activated protein kinase subunit beta-1 [KO:K07199]
+            5565  PRKAB2; 5'-AMP-activated protein kinase subunit beta-2 [KO:K07199]
+            5571  PRKAG1; 5'-AMP-activated protein kinase subunit gamma-1 isoform 1 [KO:K07200]
+            5594  MAPK1; mitogen-activated protein kinase 1 [KO:K04371] [EC:2.7.11.24]
+            5595  MAPK3; mitogen-activated protein kinase 3 isoform 1 [KO:K04371] [EC:2.7.11.24]
+            5599  MAPK8; mitogen-activated protein kinase 8 isoform alpha2 [KO:K04440] [EC:2.7.11.24]
+            5600  MAPK11; mitogen-activated protein kinase 11 [KO:K04441] [EC:2.7.11.24]
+            5601  MAPK9; mitogen-activated protein kinase 9 isoform alpha2 [KO:K04440] [EC:2.7.11.24]
+            5602  MAPK10; mitogen-activated protein kinase 10 isoform 1 [KO:K04440] [EC:2.7.11.24]
+            5603  MAPK13; mitogen-activated protein kinase 13 [KO:K04441] [EC:2.7.11.24]
+            5604  MAP2K1; dual specificity mitogen-activated protein kinase kinase 1 isoform 1 [KO:K04368] [EC:2.7.12.2]
+            5605  MAP2K2; dual specificity mitogen-activated protein kinase kinase 2 isoform 1 [KO:K04369] [EC:2.7.12.2]
+            5728  PTEN; phosphatidylinositol 3,4,5-trisphosphate 3-phosphatase and dual-specificity protein phosphatase PTEN isoform PTEN [KO:K01110] [EC:3.1.3.16 3.1.3.48 3.1.3.67]
+            57818  G6PC2; glucose-6-phosphatase 2 isoform 1 [KO:K01084] [EC:3.1.3.9]
+            5894  RAF1; RAF proto-oncogene serine/threonine-protein kinase isoform b [KO:K04366] [EC:2.7.11.1]
+            5896  RAG1; V(D)J recombination-activating protein 1 [KO:K10628] [EC:2.3.2.27]
+            5897  RAG2; V(D)J recombination-activating protein 2 [KO:K10988]
+            5934  RBL2; retinoblastoma-like protein 2 isoform 1 [KO:K16332]
+            595  CCND1; G1/S-specific cyclin-D1 [KO:K04503]
+            604  BCL6; B-cell lymphoma 6 protein isoform 1 [KO:K15618]
+            6300  MAPK12; mitogen-activated protein kinase 12 isoform 1 [KO:K04441] [EC:2.7.11.24]
+            6446  SGK1; serine/threonine-protein kinase Sgk1 isoform 1 [KO:K13302] [EC:2.7.11.1]
+            6502  SKP2; S-phase kinase-associated protein 2 isoform 1 [KO:K03875]
+            6517  SLC2A4; solute carrier family 2, facilitated glucose transporter member 4 [KO:K07191]
+            664  BNIP3; BCL2/adenovirus E1B 19 kDa protein-interacting protein 3 [KO:K15464]
+            6648  SOD2; superoxide dismutase [Mn], mitochondrial isoform A precursor [KO:K04564] [EC:1.15.1.1]
+            6654  SOS1; son of sevenless homolog 1 isoform 1 [KO:K03099]
+            6655  SOS2; son of sevenless homolog 2 isoform 1 [KO:K03099]
+            673  BRAF; serine/threonine-protein kinase B-raf isoform 1 [KO:K04365] [EC:2.7.11.1]
+            6774  STAT3; signal transducer and activator of transcription 3 isoform 1 [KO:K04692]
+            6789  STK4; serine/threonine-protein kinase 4 isoform 1 [KO:K04411]
+            6794  STK11; serine/threonine-protein kinase STK11 isoform 1 [KO:K07298] [EC:2.7.11.1]
+            7040  TGFB1; transforming growth factor beta-1 proprotein preproprotein [KO:K13375]
+            7042  TGFB2; transforming growth factor beta-2 proprotein isoform 2 preproprotein [KO:K13376]
+            7043  TGFB3; transforming growth factor beta-3 proprotein isoform 1 preproprotein [KO:K13377]
+            7046  TGFBR1; TGF-beta receptor type-1 isoform 1 precursor [KO:K04674] [EC:2.7.11.30]
+            7048  TGFBR2; TGF-beta receptor type-2 isoform B precursor [KO:K04388] [EC:2.7.11.30]
+            7874  USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform 1 [KO:K11838] [EC:3.4.19.12]
+            80854  SETD7; histone-lysine N-methyltransferase SETD7 isoform 1 [KO:K11431] [EC:2.1.1.364]
+            847  CAT; catalase [KO:K03781] [EC:1.11.1.6]
+            8471  IRS4; insulin receptor substrate 4 isoform 1 [KO:K17446]
+            8503  PIK3R3; phosphatidylinositol 3-kinase regulatory subunit gamma isoform 1 [KO:K02649]
+            85417  CCNB3; G2/mitotic-specific cyclin-B3 isoform 3 [KO:K21771]
+            8660  IRS2; insulin receptor substrate 2 [KO:K07187]
+            8698  S1PR4; sphingosine 1-phosphate receptor 4 precursor [KO:K04293]
+            8743  TNFSF10; tumor necrosis factor ligand superfamily member 10 isoform 1 [KO:K04721]
+            891  CCNB1; G2/mitotic-specific cyclin-B1 isoform 1 [KO:K05868]
+            894  CCND2; G1/S-specific cyclin-D2 [KO:K10151]
+            901  CCNG2; cyclin-G2 [KO:K10146]
+            9133  CCNB2; G2/mitotic-specific cyclin-B2 [KO:K21770]
+            9140  ATG12; ubiquitin-like protein ATG12 isoform 1 [KO:K08336]
+            92579  G6PC3; glucose-6-phosphatase 3 isoform 1 [KO:K01084] [EC:3.1.3.9]
+            9454  HOMER3; homer protein homolog 3 isoform 1 [KO:K15010]
+            9455  HOMER2; homer protein homolog 2 isoform 2 [KO:K15010]
+            9456  HOMER1; homer protein homolog 1 isoform 1 [KO:K15010]
+COMPOUND    C00008  ADP
+            C00020  AMP
+            C00025  L-Glutamate
+            C00031  D-Glucose
+            C05981  Phosphatidylinositol-3,4,5-trisphosphate
+REFERENCE   PMID:17470511
+  AUTHORS   Glauser DA, Schlegel W
+  TITLE     The emerging role of FOXO transcription factors in pancreatic beta cells.
+  JOURNAL   J Endocrinol 193:195-207 (2007)
+            DOI:10.1677/JOE-06-0191
+REFERENCE   PMID:17522590
+  AUTHORS   van der Horst A, Burgering BM
+  TITLE     Stressing the role of FoxO proteins in lifespan and disease.
+  JOURNAL   Nat Rev Mol Cell Biol 8:440-50 (2007)
+            DOI:10.1038/nrm2190
+REFERENCE   PMID:21440011
+  AUTHORS   Zhang X, Tang N, Hadden TJ, Rishi AK
+  TITLE     Akt, FoxO and regulation of apoptosis.
+  JOURNAL   Biochim Biophys Acta 1813:1978-86 (2011)
+            DOI:10.1016/j.bbamcr.2011.03.010
+REFERENCE   PMID:23325358
+  AUTHORS   Eijkelenboom A, Burgering BM
+  TITLE     FOXOs: signalling integrators for homeostasis maintenance.
+  JOURNAL   Nat Rev Mol Cell Biol 14:83-97 (2013)
+            DOI:10.1038/nrm3507
+REFERENCE   PMID:17569704
+  AUTHORS   Daitoku H, Fukamizu A
+  TITLE     FOXO transcription factors in the regulatory networks of longevity.
+  JOURNAL   J Biochem 141:769-74 (2007)
+            DOI:10.1093/jb/mvm104
+REFERENCE   PMID:19701188
+  AUTHORS   Hedrick SM
+  TITLE     The cunning little vixen: Foxo and the cycle of life and death.
+  JOURNAL   Nat Immunol 10:1057-63 (2009)
+            DOI:10.1038/ni.1784
+REFERENCE   PMID:15516968
+  AUTHORS   Coffer PJ, Burgering BM
+  TITLE     Forkhead-box transcription factors and their role in the immune system.
+  JOURNAL   Nat Rev Immunol 4:889-99 (2004)
+            DOI:10.1038/nri1488
+REFERENCE   PMID:22902436
+  AUTHORS   Ro SH, Liu D, Yeo H, Paik JH
+  TITLE     FoxOs in neural stem cell fate decision.
+  JOURNAL   Arch Biochem Biophys 534:55-63 (2013)
+            DOI:10.1016/j.abb.2012.07.017
+REFERENCE   PMID:18403263
+  AUTHORS   Maiese K, Chong ZZ, Shang YC
+  TITLE     OutFOXOing disease and disability: the therapeutic potential of targeting FoxO proteins.
+  JOURNAL   Trends Mol Med 14:219-27 (2008)
+            DOI:10.1016/j.molmed.2008.03.002
+REFERENCE   PMID:23801966
+  AUTHORS   Hagenbuchner J, Ausserlechner MJ
+  TITLE     Mitochondria and FOXO3: breath or die.
+  JOURNAL   Front Physiol 4:147 (2013)
+            DOI:10.3389/fphys.2013.00147
+REFERENCE   PMID:18045156
+  AUTHORS   Maiese K, Chong ZZ, Shang YC
+  TITLE     "Sly as a FOXO": new paths with Forkhead signaling in the brain.
+  JOURNAL   Curr Neurovasc Res 4:295-302 (2007)
+            DOI:10.2174/156720207782446306
+REFERENCE   PMID:22761423
+  AUTHORS   Oh HM, Yu CR, Dambuza I, Marrero B, Egwuagu CE
+  TITLE     STAT3 protein interacts with Class O Forkhead transcription factors in the cytoplasm and regulates nuclear/cytoplasmic localization of FoxO1 and FoxO3a proteins in CD4(+) T cells.
+  JOURNAL   J Biol Chem 287:30436-43 (2012)
+            DOI:10.1074/jbc.M112.359661
+REFERENCE   PMID:21238503
+  AUTHORS   Huang H, Tindall DJ
+  TITLE     Regulation of FOXO protein stability via ubiquitination and proteasome degradation.
+  JOURNAL   Biochim Biophys Acta 1813:1961-4 (2011)
+            DOI:10.1016/j.bbamcr.2011.01.007
+REFERENCE   PMID:16288288
+  AUTHORS   Greer EL, Brunet A
+  TITLE     FOXO transcription factors at the interface between longevity and tumor suppression.
+  JOURNAL   Oncogene 24:7410-25 (2005)
+            DOI:10.1038/sj.onc.1209086
+REFERENCE   PMID:15084259
+  AUTHORS   Seoane J, Le HV, Shen L, Anderson SA, Massague J
+  TITLE     Integration of Smad and forkhead pathways in the control of neuroepithelial and glioblastoma cell proliferation.
+  JOURNAL   Cell 117:211-23 (2004)
+            DOI:10.1016/S0092-8674(04)00298-3
+REFERENCE   PMID:18951090
+  AUTHORS   Yamagata K, Daitoku H, Takahashi Y, Namiki K, Hisatake K, Kako K, Mukai H, Kasuya Y, Fukamizu A
+  TITLE     Arginine methylation of FOXO transcription factors inhibits their phosphorylation by Akt.
+  JOURNAL   Mol Cell 32:221-31 (2008)
+            DOI:10.1016/j.molcel.2008.09.013
+REFERENCE   PMID:16964248
+  AUTHORS   van der Horst A, de Vries-Smits AM, Brenkman AB, van Triest MH, van den Broek N, Colland F, Maurice MM, Burgering BM
+  TITLE     FOXO4 transcriptional activity is regulated by monoubiquitination and USP7/HAUSP.
+  JOURNAL   Nat Cell Biol 8:1064-73 (2006)
+            DOI:10.1038/ncb1469
+REFERENCE   PMID:21613825
+  AUTHORS   Zhang Y, Gan B, Liu D, Paik JH
+  TITLE     FoxO family members in cancer.
+  JOURNAL   Cancer Biol Ther 12:253-9 (2011)
+            DOI:10.4161/cbt.12.4.15954
+REFERENCE   PMID:15005655
+  AUTHORS   Van Der Heide LP, Hoekman MF, Smidt MP
+  TITLE     The ins and outs of FoxO shuttling: mechanisms of FoxO translocation and transcriptional regulation.
+  JOURNAL   Biochem J 380:297-309 (2004)
+            DOI:10.1042/BJ20040167
+REL_PATHWAY hsa00010  Glycolysis / Gluconeogenesis
+            hsa00020  Citrate cycle (TCA cycle)
+            hsa00190  Oxidative phosphorylation
+            hsa04010  MAPK signaling pathway
+            hsa04110  Cell cycle
+            hsa04120  Ubiquitin mediated proteolysis
+            hsa04140  Autophagy - animal
+            hsa04151  PI3K-Akt signaling pathway
+            hsa04210  Apoptosis
+            hsa04350  TGF-beta signaling pathway
+            hsa04630  JAK-STAT signaling pathway
+            hsa04910  Insulin signaling pathway
+KO_PATHWAY  ko04068
+///

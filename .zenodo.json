@@ -1,0 +1,36 @@
+{
+  "title": "Diabetic osteoporosis public-transcriptome reanalysis",
+  "description": "Reproducible code and derived non-identifying outputs for an evidence-graded public-transcriptome reanalysis of diabetic osteoporosis. Direct DOP discovery is separated from diabetes-only, low-BMD, orthogonal, and single-cell reference-localization evidence. The package is hypothesis-generating and does not claim diagnostic, causal, or therapeutic validity.",
+  "upload_type": "software",
+  "license": "MIT",
+  "version": "0.2.0",
+  "keywords": [
+    "diabetic osteoporosis",
+    "type 2 diabetes",
+    "bone metabolism",
+    "transcriptomics",
+    "pathway analysis",
+    "reproducibility"
+  ],
+  "creators": [
+    {
+      "name": "Pan, Jingshi",
+      "affiliation": "Department of Trauma Surgery, Affiliated Hospital of Jiangnan University"
+    },
+    {
+      "name": "Ding, Lingtao",
+      "affiliation": "Department of Trauma Surgery, Affiliated Hospital of Jiangnan University"
+    },
+    {
+      "name": "Ding, Haixiang",
+      "affiliation": "Department of Trauma Surgery, Affiliated Hospital of Jiangnan University"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1038/s41598-025-89235-2",
+      "relation": "isDerivedFrom",
+      "resource_type": "publication-article"
+    }
+  ]
+}
