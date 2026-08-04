@@ -1,15 +1,14 @@
 cff-version: 1.2.0
-message: "If you use this code or derived tables, please cite the repository release and the associated manuscript."
-title: "Diabetic osteoporosis public-transcriptome reanalysis"
+message: "If you use this code or derived tables, please cite the v0.4.0 repository release and the associated manuscript."
+title: "Evidence-tiered diabetic osteoporosis public-transcriptome reanalysis"
 type: software
-version: "0.3.0"
-date-released: "2026-08-01"
+version: "0.4.0"
+date-released: "2026-08-05"
 repository-code: "https://github.com/TUANZIDING/diabetic-osteoporosis-public-transcriptome"
-doi: "10.5281/zenodo.21739870"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.21739170"
-    description: "Zenodo concept DOI for all versions"
+    description: "Zenodo concept DOI for all versions; the v0.4.0 version DOI is added after Zenodo publication."
 license: MIT
 authors:
   - family-names: Pan
@@ -22,10 +21,11 @@ authors:
     given-names: Haixiang
     affiliation: "Department of Trauma Surgery, Affiliated Hospital of Jiangnan University"
 abstract: >-
-  Reproducible code and derived non-identifying outputs for an evidence-graded
-  public-transcriptome reanalysis of diabetic osteoporosis, separating direct
-  discovery from diabetes-only, low-BMD, orthogonal, and reference-localization
-  evidence tiers.
+  Reproducible code, derived non-identifying outputs, and publication-grade
+  figures for an evidence-tiered public-transcriptome reanalysis of diabetic
+  osteoporosis. The release separates direct discovery from proxy, orthogonal,
+  and single-cell reference-localization evidence and makes no claim of
+  independent direct-DOP validation.
 keywords:
   - diabetic osteoporosis
   - type 2 diabetes
@@ -33,3 +33,4 @@ keywords:
   - transcriptomics
   - pathway analysis
   - reproducibility
+  - public data

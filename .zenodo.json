@@ -1,16 +1,17 @@
 {
-  "title": "Diabetic osteoporosis public-transcriptome reanalysis",
-  "description": "Reproducible code and derived non-identifying outputs for an evidence-graded public-transcriptome reanalysis of diabetic osteoporosis. Direct DOP discovery is separated from diabetes-only, low-BMD, orthogonal, and single-cell reference-localization evidence. The package is hypothesis-generating and does not claim diagnostic, causal, or therapeutic validity.",
+  "title": "Evidence-tiered diabetic osteoporosis public-transcriptome reanalysis",
+  "description": "Reproducible code, derived non-identifying outputs, and figures for a multi-method public-data reanalysis of diabetic osteoporosis. The release separates direct DOP discovery from diabetes-only, low-BMD, cell-model, serum-miRNA, and single-cell reference contexts. Direct clinical-label tests are under-resolved after prespecified multiplicity correction; no independent direct-DOP validation is claimed.",
   "upload_type": "software",
   "license": "MIT",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "keywords": [
     "diabetic osteoporosis",
     "type 2 diabetes",
     "bone metabolism",
     "transcriptomics",
     "pathway analysis",
-    "reproducibility"
+    "reproducibility",
+    "public data"
   ],
   "creators": [
     {
@@ -27,6 +28,11 @@
     }
   ],
   "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.21739170",
+      "relation": "isVersionOf",
+      "resource_type": "software"
+    },
     {
       "identifier": "10.1038/s41598-025-89235-2",
       "relation": "isDerivedFrom",

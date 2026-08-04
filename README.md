@@ -1,51 +1,36 @@
 # Diabetic osteoporosis public-transcriptome reanalysis
 
-Reproducible code and derived non-identifying outputs for:
+Reproducible code, derived non-identifying outputs, and publication-grade figures for an evidence-tiered public-transcriptome reanalysis of diabetic osteoporosis.
 
-> Pre-specified endocrine–bone axis activity and cross-cohort reproducibility in diabetic osteoporosis: an evidence-graded public transcriptome reanalysis
+## v0.4.0 scope
 
-Status: Scientific Reports initial-submission analysis package v0.3.0. This repository is a public reproducibility deposit, not a claim of clinical validation or journal acceptance.
+This release supports the PLOS ONE major-revision manuscript. It separates direct human diabetic osteoporosis (DOP) discovery from diabetes-only, low-bone-mineral-density, cell-model, serum-miRNA, and single-cell reference contexts.
 
-## Scope and interpretation
+The direct DOP matrix contains Normal, type 2 diabetes (T2D), and DOP samples of 3/3/3. Three prespecified pathway-scoring methods, exact label-permutation tests, two levels of Benjamini–Hochberg correction, and 10,000 expression- and size-matched random gene sets are reported. The direct clinical-label tests are under-resolved: no pathway–method result survives the prespecified multiplicity correction. Random-set sensitivity results are reported separately and do not validate the clinical labels.
 
-The analysis separates five evidence roles:
+The GSE169396 layer is sample-aware descriptive localization only; its four samples do not provide a DOP comparison. GSE70318 passed cohort and matrix quality control, but the prespecified strong-evidence miRNA–target resource could not be retrieved. The pathway/outcome branch therefore stopped without predicted-target substitution, threshold relaxation, classifier testing, or ROC analysis.
 
-1. direct human diabetic osteoporosis (DOP) discovery;
-2. diabetes-only proxy evidence;
-3. low-BMD proxy evidence;
-4. orthogonal diabetes–bone-cell and low-BMD public validation contexts; and
-5. single-cell reference localization.
-
-The direct-DOP discovery matrix contains Normal/T2D/DMOP samples of 3/3/3. GSE180504 is a T2D-serum osteogenic-cell context with 2 samples per analysed group. GSE56815 is a menopause-adjusted low-BMD monocyte cohort with 40 samples per group. Neither orthogonal layer is an independent direct-DOP cohort.
-
-The results are hypothesis-generating. No diagnostic signature, causal mechanism, treatment recommendation, or therapeutic target is claimed. No pathway retained a false-discovery-adjusted q value below 0.05 in the reported contrasts.
+No independent direct-DOP cohort validation, diagnostic signature, causal mechanism, treatment recommendation, or therapeutic target is claimed.
 
 ## Repository contents
 
-- `scripts/`: pathway scoring, robustness statistics, orthogonal validation, single-cell localization, figure, supplementary-table, and reference-verification scripts.
-- `results/`: derived pathway scores, statistical summaries, public-data provenance, and integrity manifests. Raw third-party expression files are not redistributed.
-- `data/metadata/`: public accession/platform metadata and KEGG pathway records with contact fields removed from the copied metadata.
-- `figures/`: PNG and PDF figures generated from stored result tables.
-- `supplementary/`: Supplementary Tables S1–S4.
-- `manuscript/`: the English manuscript source for the v0.3.0 submission package.
-- `reports/`: reference verification and AI internal mock statistics/bone-metabolism review. The mock review is not a real independent expert sign-off.
+- `scripts/v0.4.0/`: frozen v2 analysis, single-cell localization, GSE70318 audit, and figure-generation scripts.
+- `results/v0.4.0/`: machine-readable pathway scores, exact statistics, random-set calibration, QC records, sample-aware localization, and the computational environment.
+- `figures/plos_one_v2/`: SVG, PDF, PNG, and 600-dpi TIFF figure outputs.
+- `supplementary/plos_one_v2/`: supplementary tables and machine-readable supporting files.
+- `reports/v0.4.0/`: statistical/bone-metabolism audit, figure contract, and reference verification.
+- Earlier v0.3.0 files are retained for provenance; they are not merged with the v0.4.0 result set.
 
-## Public data provenance
+Raw GEO or article-supplement files are not redistributed. Obtain source data only from the official accession and publication records listed in the manuscript and source reports.
 
-The official accession URLs, evidence tiers, file fingerprints, exclusions, and analysis limits are in `results/data_acquisition_manifest.json`. The main accessions are GSE156061, GSE62402, GSE169396, GSE180504, and GSE56815; the direct-DOP supplement is linked from the source Scientific Reports article. The raw files must be obtained from their official sources and placed at the input paths expected by the scripts if a full rerun is required.
+## Reproduction
 
-Raw GEO or article-supplement files are intentionally excluded from this repository. Public availability of a source record does not automatically grant redistribution rights, and excluding raw inputs also prevents accidental publication of third-party contact metadata.
+Use Python 3.11 or later and install the pinned-compatible dependencies in `requirements.txt`. Run the scripts from the repository root after obtaining the permitted public source files. The committed v0.4.0 result tables and figures are the audited outputs used by the revised manuscript. Compare rerun files with the committed tables and review all source-file fingerprints before treating a rerun as release-equivalent.
 
-## Reproduction outline
+## Citation and archive
 
-Use Python 3.12 or later with NumPy, pandas, SciPy, statsmodels, and Matplotlib. Install the analysis dependencies in a clean environment, obtain only the permitted source files from the official URLs in the manifest, and place them at the paths documented in the scripts. Then run the analysis scripts from the repository root. The derived outputs already committed here are the audited public-data outputs used for the manuscript figures and tables. The manuscript explicitly distinguishes direct-DOP discovery from proxy and orthogonal contexts; no independent direct-DOP cohort validation is claimed.
-
-The code uses fixed seeds where bootstrap resampling is performed. Before treating a rerun as a release-equivalent result, compare the generated files with the stored tables and review the source-file SHA-256 values.
-
-## Citation and DOI
-
-The v0.3.0 release is permanently archived in Zenodo at [10.5281/zenodo.21739870](https://doi.org/10.5281/zenodo.21739870). The concept DOI [10.5281/zenodo.21739170](https://doi.org/10.5281/zenodo.21739170) resolves to the latest version; the GitHub repository remains the live code and issue-tracking location.
+The repository is the live code and issue-tracking location. The v0.4.0 Zenodo version DOI will be recorded in `CITATION.cff`, the release notes, and the repository metadata after Zenodo creates the new version. The Zenodo concept DOI for the archive is [10.5281/zenodo.21739170](https://doi.org/10.5281/zenodo.21739170).
 
 ## Responsible use
 
-This package analyses public third-party data and contains no newly collected human or animal data. It must not be used for patient diagnosis, treatment selection, or causal inference. The authors remain responsible for final author order, declarations, source-study permissions, and manuscript submission decisions.
+This package analyses de-identified public third-party data and contains no newly collected human or animal data. It must not be used for patient diagnosis, treatment selection, or causal inference. The authors remain responsible for the scientific manuscript, author declarations, source-study permissions, and journal submission decisions.

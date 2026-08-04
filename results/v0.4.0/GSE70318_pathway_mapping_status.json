@@ -1,0 +1,13 @@
+{
+  "status": "BLOCKED_SOURCE_UNAVAILABLE",
+  "planned_source": "miRTarBase strong-experimental-evidence human miRNA-target interactions",
+  "planned_release": "v10.0 strong-evidence export, as frozen in the Gate-B plan",
+  "attempted_official_hosts": [
+    "awi.cuhk.edu.cn",
+    "mirtarbase.cuhk.edu.cn"
+  ],
+  "failure_summary": "official release/download endpoints timed out repeatedly; one legacy cache path returned HTTP 404",
+  "stop_rule_applied": "no threshold relaxation, no substitution with predicted targets, and no pathway-outcome test",
+  "independent_validation_claim": "not established",
+  "permitted_use": "cohort and matrix QC plus contextual description only"
+}

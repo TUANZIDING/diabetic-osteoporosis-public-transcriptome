@@ -1,0 +1,13 @@
+{
+  "source": "GSE169396",
+  "samples": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+  ],
+  "sample_count": 4,
+  "inferential_unit": "sample; cell-level values are descriptive subsamples",
+  "disease_comparison": "not performed because DOP status is absent",
+  "interpretation": "human bone reference localization only"
+}

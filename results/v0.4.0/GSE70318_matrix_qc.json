@@ -1,0 +1,21 @@
+{
+  "source": "GSE70318",
+  "assay": "serum miRNA qRT-PCR normalized delta Cq matrix",
+  "n_samples": 74,
+  "n_mirnas": 153,
+  "blank_trailing_rows_excluded": 22,
+  "missing_values": 0,
+  "clinical_group_sizes": {
+    "T2D_fracture": 19,
+    "T2D_no_fracture": 19,
+    "nonT2D_fracture": 19,
+    "nonT2D_no_fracture": 17
+  },
+  "all_female": true,
+  "documented_scale_statement": "Matrix normalized contains delta Cq values: Normalization was performed through imputation of empty values and subsequently by global mean centering according to the spike-in data  Where a higher value indicates that a determined miRNA is more abundant in the analyzed sample.",
+  "analysis_scale_action": "no sign inversion; GEO explicitly states that higher normalized values indicate greater miRNA abundance",
+  "pca_variance_explained_pc1": 0.4927811748559107,
+  "pca_variance_explained_pc2": 0.06986438620855585,
+  "soft_sha256": "ddff845a9a7a0dabb7dbbb1317333a1c02775d6ee597c3cfc68934dee9a3cdb5",
+  "normalized_matrix_sha256": "b13b9fcea7152cc25141018e4ccf4b65cecd150e99d5641860304a55cdb5cb05"
+}

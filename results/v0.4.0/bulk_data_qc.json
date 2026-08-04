@@ -1,0 +1,95 @@
+{
+  "direct_DOP": {
+    "source": "direct_DOP_supplement",
+    "group_sizes": {
+      "Normal": 3,
+      "T2D": 3,
+      "DMOP": 3
+    },
+    "data_type": "supplementary RNA-seq expression CSV",
+    "genes_after_collapse": 38053,
+    "samples": 9,
+    "missing_values": 0,
+    "sample_exclusions": 0,
+    "methods": [
+      "mean_z",
+      "rank_score",
+      "ssgsea_nes"
+    ]
+  },
+  "GSE156061": {
+    "source": "GSE156061",
+    "group_sizes": {
+      "Control": 5,
+      "T2D": 5
+    },
+    "data_type": "GEO supplementary raw-count file as supplied",
+    "genes_after_collapse": 24822,
+    "samples": 10,
+    "missing_values": 0,
+    "sample_exclusions": 0,
+    "methods": [
+      "mean_z",
+      "rank_score",
+      "ssgsea_nes"
+    ]
+  },
+  "GSE62402": {
+    "source": "GSE62402",
+    "group_sizes": {
+      "Low_BMD": 5,
+      "High_BMD": 5
+    },
+    "data_type": "GEO processed log2 RMA signal",
+    "platform": "GPL5175",
+    "low_bmd_mapping": "ams_D samples mapped to low BMD from official GSM metadata",
+    "genes_after_collapse": 7240,
+    "samples": 10,
+    "missing_values": 0,
+    "sample_exclusions": 0,
+    "methods": [
+      "mean_z",
+      "rank_score",
+      "ssgsea_nes"
+    ]
+  },
+  "GSE180504": {
+    "source": "GSE180504",
+    "role": "cell_model",
+    "group_sizes": {
+      "Lean": 2,
+      "Obese": 2,
+      "T2D": 2
+    },
+    "genes_after_collapse": 16493,
+    "samples": 6,
+    "missing_values": 0,
+    "sample_exclusions": 0,
+    "methods": [
+      "mean_z",
+      "rank_score",
+      "ssgsea_nes"
+    ]
+  },
+  "GSE56815": {
+    "source": "GSE56815",
+    "role": "bone_proxy",
+    "group_sizes": {
+      "high_bmd": 40,
+      "low_bmd": 40
+    },
+    "menopause": {
+      "postmenopausal": 40,
+      "premenopausal": 40
+    },
+    "genes_after_collapse": 13100,
+    "samples": 80,
+    "missing_values": 0,
+    "sample_exclusions": 0,
+    "methods": [
+      "mean_z",
+      "rank_score",
+      "ssgsea_nes"
+    ]
+  }
+}
