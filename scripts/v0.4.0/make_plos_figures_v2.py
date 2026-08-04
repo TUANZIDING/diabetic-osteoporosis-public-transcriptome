@@ -14,9 +14,9 @@ import pandas as pd
 import seaborn as sns
 
 
-ROOT = Path(__file__).resolve().parents[1]
-RUN = ROOT / "results/run_9d975c7eaccb4994"
-OUT = ROOT / "researchwrite/scientific-reports-diabetic-osteoporosis/exports/figures/v2"
+ROOT = Path(__file__).resolve().parents[2]
+RUN = ROOT / "results/v0.4.0"
+OUT = ROOT / "figures/plos_one_v2"
 OUT.mkdir(parents=True, exist_ok=True)
 
 mpl.rcParams.update({
@@ -212,9 +212,21 @@ def fig_s1_mirna_qc() -> None:
     ax.set_title("Unsupervised matrix QC", loc="left"); ax.legend(fontsize=6)
 
     ax = fig.add_subplot(gs[0, 2]); ax.axis("off"); panel(ax, "c")
-    text = "Matrix integrity\n74 samples · 153 miRNAs\n0 missing values\n22 blank trailing rows excluded\n\nPrespecified boundary\nStrong-evidence target map unavailable\nNo pathway-outcome test performed\nIndependent validation not established"
+    text = (
+        "Matrix integrity\n"
+        "74 samples · 153 miRNAs\n"
+        "0 missing values\n"
+        "22 blank trailing rows excluded\n\n"
+        "Prespecified boundary\n"
+        "Strong-evidence target map\n"
+        "unavailable\n"
+        "No pathway-outcome test\n"
+        "performed\n"
+        "Independent validation\n"
+        "not established"
+    )
     ax.add_patch(plt.Rectangle((.04, .05), .92, .9, transform=ax.transAxes, facecolor="#FFF4E5", edgecolor=ORANGE, lw=.9))
-    ax.text(.11, .88, text, transform=ax.transAxes, va="top", linespacing=1.4)
+    ax.text(.11, .88, text, transform=ax.transAxes, va="top", fontsize=5.8, linespacing=1.35, clip_on=True)
     save(fig, "Figure_S1_GSE70318_QC")
 
 

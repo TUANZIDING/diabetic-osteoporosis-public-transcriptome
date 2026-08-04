@@ -1,17 +1,14 @@
 cff-version: 1.2.0
-message: "If you use this code or derived tables, please cite the v0.4.0 repository release and the associated manuscript."
+message: "If you use this code or derived tables, please cite the v0.4.1 repository release and the associated manuscript."
 title: "Evidence-tiered diabetic osteoporosis public-transcriptome reanalysis"
 type: software
-version: "0.4.0"
+version: "0.4.1"
 date-released: "2026-08-05"
 repository-code: "https://github.com/TUANZIDING/diabetic-osteoporosis-public-transcriptome"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.21739170"
     description: "Zenodo concept DOI for all versions."
-  - type: doi
-    value: "10.5281/zenodo.21798135"
-    description: "Zenodo DOI for the v0.4.0 release."
 license: MIT
 authors:
   - family-names: Pan

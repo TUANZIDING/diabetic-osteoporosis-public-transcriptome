@@ -29,7 +29,7 @@ Use Python 3.11 or later and install the pinned-compatible dependencies in `requ
 
 ## Citation and archive
 
-The repository is the live code and issue-tracking location. Cite the v0.4.0 release with [10.5281/zenodo.21798135](https://doi.org/10.5281/zenodo.21798135); the Zenodo concept DOI for all archive versions is [10.5281/zenodo.21739170](https://doi.org/10.5281/zenodo.21739170).
+The repository is the live code and issue-tracking location. The corrected v0.4.1 release will carry a new Zenodo version DOI; the earlier v0.4.0 archive is [10.5281/zenodo.21798135](https://doi.org/10.5281/zenodo.21798135). The Zenodo concept DOI for all archive versions is [10.5281/zenodo.21739170](https://doi.org/10.5281/zenodo.21739170).
 
 ## Responsible use
 

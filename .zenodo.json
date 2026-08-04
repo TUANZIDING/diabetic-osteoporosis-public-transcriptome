@@ -3,7 +3,7 @@
   "description": "Reproducible code, derived non-identifying outputs, and figures for a multi-method public-data reanalysis of diabetic osteoporosis. The release separates direct DOP discovery from diabetes-only, low-BMD, cell-model, serum-miRNA, and single-cell reference contexts. Direct clinical-label tests are under-resolved after prespecified multiplicity correction; no independent direct-DOP validation is claimed.",
   "upload_type": "software",
   "license": "MIT",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "keywords": [
     "diabetic osteoporosis",
     "type 2 diabetes",
