@@ -11,4 +11,4 @@ This release adds the v2 public-data analysis package for the PLOS ONE major-rev
 - No independent direct-DOP cohort validation, diagnostic classifier, causal mechanism, or therapeutic target is claimed.
 - Raw third-party expression files, private author documents, formal submission DOCX files, cover letters, local Harness ledgers, and approval challenges are excluded.
 
-The v0.4.0 version DOI will be added here after Zenodo creates the new version. The archive concept DOI is https://doi.org/10.5281/zenodo.21739170.
+The v0.4.0 version DOI is https://doi.org/10.5281/zenodo.21798135. The archive concept DOI is https://doi.org/10.5281/zenodo.21739170.

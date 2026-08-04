@@ -8,7 +8,10 @@ repository-code: "https://github.com/TUANZIDING/diabetic-osteoporosis-public-tra
 identifiers:
   - type: doi
     value: "10.5281/zenodo.21739170"
-    description: "Zenodo concept DOI for all versions; the v0.4.0 version DOI is added after Zenodo publication."
+    description: "Zenodo concept DOI for all versions."
+  - type: doi
+    value: "10.5281/zenodo.21798135"
+    description: "Zenodo DOI for the v0.4.0 release."
 license: MIT
 authors:
   - family-names: Pan
