@@ -7,6 +7,9 @@ date-released: "2026-08-05"
 repository-code: "https://github.com/TUANZIDING/diabetic-osteoporosis-public-transcriptome"
 identifiers:
   - type: doi
+    value: "10.5281/zenodo.21798432"
+    description: "Zenodo DOI for the v0.4.1 release."
+  - type: doi
     value: "10.5281/zenodo.21739170"
     description: "Zenodo concept DOI for all versions."
 license: MIT

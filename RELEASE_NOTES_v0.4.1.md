@@ -7,4 +7,4 @@ This patch release corrects the text layout of panel C in Supplementary Figure S
 - The public package retains the evidence-tier boundary: no independent direct-DOP pathway validation, diagnostic classifier, causal mechanism, or therapeutic target is claimed.
 - Raw third-party expression files, private author documents, formal submission DOCX files, cover letters, local Harness ledgers, and approval challenges remain excluded.
 
-The v0.4.1 Zenodo version DOI will be added after publication. The archive concept DOI is https://doi.org/10.5281/zenodo.21739170.
+The v0.4.1 Zenodo version DOI is https://doi.org/10.5281/zenodo.21798432. The archive concept DOI is https://doi.org/10.5281/zenodo.21739170.
